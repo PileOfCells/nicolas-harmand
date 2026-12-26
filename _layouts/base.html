@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+{%- include head.html -%}
+</head>
+<body>
+{%- include skip-link.html -%}
+{%- include nav.html -%}
+<main id="main" class="main-content" tabindex="-1">
+{%- comment -%}
+  Espaces insécables avant ; : ? ! et à l'intérieur des guillemets français.
+  Les sources gardent des espaces simples, plus faciles à modifier.
+{%- endcomment -%}
+{%- if page.lang == "fr" -%}
+{%- assign nb = "&nbsp;" -%}
+{%- assign q = nb | append: "?" -%}{%- assign e = nb | append: "!" -%}
+{%- assign c = nb | append: ":" -%}{%- assign s = nb | append: ";" -%}
+{%- assign go = "«" | append: nb -%}{%- assign gf = nb | append: "»" -%}
+{{ content | replace: " ?", q | replace: " !", e | replace: " :", c | replace: " ;", s | replace: "« ", go | replace: " »", gf }}
+{%- else -%}
+{{ content }}
+{%- endif -%}
+</main>
+{%- include footer.html -%}
+</body>
+</html>

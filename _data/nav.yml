@@ -1,0 +1,43 @@
+# Ordre du menu latéral. `ref` doit correspondre au front-matter des pages.
+- ref: home
+  label:
+    en: Home
+    fr: Accueil
+
+- ref: research
+  label:
+    en: Research
+    fr: Recherche
+  children:
+    - ref: epithelia
+      label:
+        en: Epithelial shape
+        fr: Forme des épithéliums
+    - ref: microrheometry
+      label:
+        en: Stresses in embryos
+        fr: Contraintes dans l'embryon
+    - ref: heterogeneity
+      label:
+        en: Heterogeneous tissues
+        fr: Tissus hétérogènes
+
+- ref: publications
+  label:
+    en: Publications
+    fr: Publications
+
+- ref: teaching
+  label:
+    en: Teaching & supervision
+    fr: Enseignement & encadrement
+
+- ref: about
+  label:
+    en: CV & background
+    fr: Parcours & CV
+
+- ref: gallery
+  label:
+    en: Gallery
+    fr: Galerie

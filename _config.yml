@@ -1,0 +1,54 @@
+## Site
+title: Nicolas Harmand
+tagline: Physics of living matter
+description: >-
+  Nicolas Harmand, postdoctoral researcher at Laboratoire Jean Perrin
+  (Sorbonne Université / CNRS). Soft matter physics applied to living systems:
+  tissue mechanics, morphogenesis and in situ stress sensors.
+url: "https://pileofcells.github.io"
+baseurl: "/nicolas-harmand"
+lang: en
+
+## Build
+permalink: pretty
+sass:
+  sass_dir: _sass
+  style: compressed
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - tools/
+  - _src/
+  - README.md
+  - private/
+  - AGENTS.md
+  - CLAUDE.md
+  - .github/
+
+## jekyll-seo-tag
+author: Nicolas Harmand
+
+# Google Search Console : propriété vérifiée par le fichier
+# google6024d25b56a7fdb1.html, à la racine. Ne pas le supprimer.
+
+## Valeurs par défaut
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+      lang: en
+      # Laisse jekyll-seo-tag émettre og:image, twitter:image et
+      # twitter:card=summary_large_image ; head.html ne complète que les
+      # dimensions et le texte alternatif.
+      image: /assets/icons/og-default.jpg
+  - scope:
+      path: "fr"
+    values:
+      lang: fr

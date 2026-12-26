@@ -1,0 +1,71 @@
+---
+ref: home
+lang: fr
+permalink: /fr/
+title: Physique du vivant
+description: >-
+  Nicolas Harmand, chercheur post-doctorant au Laboratoire Jean Perrin
+  (Sorbonne Université / CNRS). Physique de la matière molle appliquée au
+  vivant : mécanique des tissus, morphogenèse et senseurs de contrainte in situ.
+---
+<!-- SYNC: index.md : toute modification ici doit être reportée sur la page anglaise. -->
+
+<section class="hero-section">
+  <div class="hero-container">
+    <div class="hero-text">
+      <h1>Nicolas Harmand</h1>
+      <p class="subtitle">Physique du vivant</p>
+      <p class="institution">Laboratoire Jean Perrin — Sorbonne Université / CNRS, Paris</p>
+
+      <div class="hero-logos">
+        <img src="{{ '/assets/img/logo-ljp-100.png' | relative_url }}" width="168" height="40" alt="Laboratoire Jean Perrin" class="inst-logo" decoding="async">
+        <img src="{{ '/assets/img/logo-su-100.png' | relative_url }}" width="99" height="40" alt="Sorbonne Université" class="inst-logo" decoding="async">
+        <img src="{{ '/assets/img/logo-cnrs-100.png' | relative_url }}" width="40" height="40" alt="CNRS" class="inst-logo" decoding="async">
+      </div>
+
+      <div class="bio">
+        <p>J'utilise la physique de la matière molle pour comprendre le vivant. Ma démarche est expérimentale : je conçois des mesures qui mettent à l'épreuve les modèles physiques des tissus (que je construis avec des théoriciens, et parfois seul) pour déterminer où ils tiennent, où ils rompent, et quel mécanisme leur manque.</p>
+        <p>Ingénieur ESPCI Paris et docteur en biophysique, j'ai passé trois ans et demi en R&amp;D industrielle chez Saint-Gobain, où j'ai travaillé sur le contrôle de l'écoulement et du dépôt de matière en impression 3D, ce qui a donné lieu à trois familles de brevets. Je suis revenu à la recherche fondamentale en 2024 au Laboratoire Jean Perrin, où je construis des gouttes senseurs et des rhéomètres magnétiques pour mesurer contraintes et propriétés matérielles à l'intérieur d'embryons en développement.</p>
+      </div>
+
+      <div class="links-wrapper">
+        <a href="mailto:{{ site.data.identity.email }}" class="btn btn-primary">Courriel</a>
+        <a href="https://scholar.google.com/citations?user={{ site.data.identity.scholar }}" rel="noopener noreferrer" target="_blank" class="btn btn-secondary">Google Scholar</a>
+        <a href="https://orcid.org/{{ site.data.identity.orcid }}" rel="noopener noreferrer" target="_blank" class="btn btn-secondary">ORCID</a>
+        <a href="{{ '/assets/docs/cv.pdf' | relative_url }}" class="btn btn-secondary">CV (PDF, 53 ko)</a>
+      </div>
+    </div>
+
+    <div class="hero-photo-wrapper">
+      {%- include picture.html name="portrait" widths="200,400,600" sizes="(max-width: 600px) 160px, 200px" w=200 h=250 alt="Nicolas Harmand" class="hero-photo" loading="eager" priority=true -%}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">Recherche</h2>
+  <div class="prose">
+    <p class="question">Comment l'hétérogénéité cellulaire et la mécanique tissulaire s'influencent-elles mutuellement ?</p>
+  </div>
+  {%- include research-cards.html -%}
+</section>
+
+<section class="section">
+  <h2 class="section-title">Publications</h2>
+  {%- assign works = site.data.publications.preprints | concat: site.data.publications.articles -%}
+  {% include pub-list.html items=works show_images=true %}
+  <p class="more"><a href="{{ '/fr/publications/' | relative_url }}">Thèse et brevets</a></p>
+</section>
+
+<section class="section">
+  <h2 class="section-title">Actualités</h2>
+  <ul class="news-list">
+    {%- assign news = site.data.news | sort: "date" | reverse -%}
+    {%- for item in news limit: 4 %}
+    <li class="news-item">
+      <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: "%m/%Y" }}</time>
+      <span>{{ item.text[page.lang] | markdownify | remove: '<p>' | remove: '</p>' }}{% if item.url %} <a href="{{ item.url }}" rel="noopener noreferrer" target="_blank">↗</a>{% endif %}</span>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>

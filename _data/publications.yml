@@ -1,0 +1,125 @@
+# Source unique : accueil, page Publications, pages thématiques, JSON-LD.
+# Pour ajouter un article, copier un bloc et l'insérer en tête de `articles`.
+# À la parution d'une prépublication, déplacer son bloc de `preprints` vers
+# `articles`, retirer `preprint: true` et mettre à jour revue, référence et DOI.
+# Métadonnées vérifiées via Crossref, bioRxiv, arXiv et Google Patents
+# (octobre et décembre 2026).
+
+preprints:
+  - year: 2026
+    title: "Open-source design and methods for a wide use of ferrofluid droplets micro-rheology"
+    authors: "N. Harmand, C. Curantz, T. Panier, O. Vasiljevic, M.-A. Breau, L.-L. Pontani"
+    journal: "bioRxiv"
+    ref: "2026.11.24.768889"
+    doi: "10.64898/2026.11.24.768889"
+    preprint: true
+    image: pub-ferrofluid
+    image_alt:
+      en: "3D view of the magnetic field module mounted on a microscope stage"
+      fr: "Vue 3D du module de champ magnétique monté sur la platine d'un microscope"
+    topic: microrheometry
+
+articles:
+  - year: 2026
+    title: "Design and optimization of in situ self-functionalizing stress sensors"
+    authors: "O. Vasiljevic*, N. Harmand*, A. Hubert, L. Kebbal, V. Bormuth, C. Hayn, J. Fouchard, E. Wandersman, M.-A. Breau, L.-L. Pontani"
+    journal: "The European Physical Journal E"
+    ref: "49, 12"
+    doi: "10.1140/epje/s10189-025-00550-y"
+    arxiv: "2507.05907"
+    image: pub-stress-sensors
+    image_alt:
+      en: "Oil droplet, in red, in contact with a tissue boundary of a zebrafish embryo, in green"
+      fr: "Goutte d'huile, en rouge, au contact d'une frontière tissulaire d'un embryon de poisson-zèbre, en vert"
+    topic: microrheometry
+    note:
+      en: "*Equal contributions"
+      fr: "*Contributions égales"
+
+  - year: 2022
+    title: "Thickness of epithelia on wavy substrates: measurements and continuous models"
+    authors: "N. Harmand, J. Dervaux, C. Poulard, S. Hénon"
+    journal: "The European Physical Journal E"
+    ref: "45 (6), 53"
+    doi: "10.1140/epje/s10189-022-00206-1"
+    arxiv: "2510.17754"
+    image: pub-epithelia-cover
+    image_alt:
+      en: "Cover image: top view of an epithelium on a wavy substrate, cells in diagonal stripes"
+      fr: "Image de couverture : épithélium sur substrat ondulé vu de dessus, cellules en bandes diagonales"
+    topic: epithelia
+    highlight:
+      en: "Journal cover"
+      fr: "Couverture du journal"
+
+  - year: 2021
+    title: "3D Shape of Epithelial Cells on Curved Substrates"
+    authors: "N. Harmand, A. Huang, S. Hénon"
+    journal: "Physical Review X"
+    ref: "11 (3), 031028"
+    doi: "10.1103/PhysRevX.11.031028"
+    # Pas de lien arXiv : 2005.07589 est une première version de mai 2020, sans
+    # la partie sur l'embryon de drosophile, et l'article est en accès libre.
+    image: pub-epithelia-section
+    image_alt:
+      en: "Cross-section of epithelial cells on the crest of a wavy substrate"
+      fr: "Coupe de cellules épithéliales sur la crête d'un substrat ondulé"
+    topic: epithelia
+    highlight:
+      en: "One of the 8 papers in the PRX collection “Highlights in Experimental Statistical, Biological, and Soft-Matter Physics” (2022)"
+      fr: "L'un des 8 articles de la collection PRX « Highlights in Experimental Statistical, Biological, and Soft-Matter Physics » (2022)"
+    highlight_url: "https://journals.aps.org/prx/collections/2022-EXP-STAT-BIO-SM-PHYSICS"
+
+# Thèse de doctorat. Le titre anglais est celui du résumé officiel (theses.fr).
+thesis:
+  year: 2019
+  title:
+    fr: "Pertinence et limites des tensions de surface et de ligne pour rendre compte des formes des cellules épithéliales"
+    en: "Merits and limits of surface and line tensions to account for the shape of epithelial cells"
+  institution: "Université Paris Cité, Laboratoire Matière et Systèmes Complexes"
+  supervisor: "Sylvie Hénon"
+  jury:
+    en: "J.-F. Joanny (chair), G. Charras and H. Delanoë-Ayari (referees), R. Clément, O. du Roure"
+    fr: "J.-F. Joanny (président), G. Charras et H. Delanoë-Ayari (rapporteurs), R. Clément, O. du Roure"
+  hal: "tel-02892746"
+  nnt: "2019UNIP7002"
+
+# Brevets : une entrée par famille. Titulaire : Saint-Gobain Weber.
+# Ordre des inventeurs et statuts relevés sur Google Patents (octobre 2026).
+# `granted` : brevets délivrés ; `pending` : demandes publiées (WO, EP en examen).
+# Google Patents écrit parfois « Frédéric Danguillaume » : c'est une erreur,
+# il s'agit bien de Raphaël Danguillaume (confirmé par Nicolas, octobre 2026).
+patents:
+  - year: 2024
+    title: "Print head for a system for three-dimensional printing of material"
+    authors: "G. Espy, R. Danguillaume, W. Bourennane, N. Harmand"
+    granted:
+      - number: "FR 3149822 B1"
+        url: "https://patents.google.com/patent/FR3149822B1/fr"
+    pending:
+      - number: "WO 2024/256462 A1"
+        url: "https://patents.google.com/patent/WO2024256462A1/en"
+      - number: "EP 4727739 A1"
+        url: "https://patents.google.com/patent/EP4727739A1/en"
+
+  - year: 2024
+    title: "3D printing system with bypass"
+    authors: "G. Espy, R. Danguillaume, W. Bourennane, N. Harmand"
+    granted:
+      - number: "FR 3149823 B1"
+        url: "https://patents.google.com/patent/FR3149823B1/fr"
+    pending:
+      - number: "EP 4477374 A1"
+        url: "https://patents.google.com/patent/EP4477374A1/en"
+
+  - year: 2023
+    title: "Control of 3D printing"
+    authors: "N. Harmand, G. Saingier, F. Zami-Pierre, R. Danguillaume"
+    granted:
+      - number: "FR 3126333 B1"
+        url: "https://patents.google.com/patent/FR3126333B1/fr"
+    pending:
+      - number: "WO 2023/025857 A1"
+        url: "https://patents.google.com/patent/WO2023025857A1/en"
+      - number: "EP 4392257 A1"
+        url: "https://patents.google.com/patent/EP4392257A1/en"

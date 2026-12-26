@@ -1,0 +1,33 @@
+# Les quatre entrées les plus récentes s'affichent sur la page d'accueil.
+# Fichier vide : la section disparaît.
+- date: 2026-11-30
+  text:
+    en: "Preprint on bioRxiv: an open-source design for ferrofluid droplet rheology, applied to the zebrafish embryo."
+    fr: "Prépublication sur bioRxiv : un dispositif en matériel libre pour la rhéologie par gouttes de ferrofluide, appliqué à l'embryon de poisson-zèbre."
+  url: https://doi.org/10.64898/2026.11.24.768889
+
+- date: 2026-11-06
+  text:
+    en: "Online lecture *Rheology of cells and tissues* for the AQV research network: [video](https://drive.google.com/drive/folders/1ifL-uzEAfAPAfwi-Xpvji1MHQw8BY1aQ) and [slides](https://drive.google.com/file/d/102zSBryY3kZPUatQ12kQhByL7cKD3kGi/view)."
+    fr: "Cours en ligne *Rheology of cells and tissues* pour le GDR AQV : [vidéo](https://drive.google.com/drive/folders/1ifL-uzEAfAPAfwi-Xpvji1MHQw8BY1aQ) et [diapositives](https://drive.google.com/file/d/102zSBryY3kZPUatQ12kQhByL7cKD3kGi/view)."
+
+- date: 2026-02-09
+  text:
+    en: "New paper in *EPJ E*: design and optimization of in situ self-functionalizing stress sensors."
+    fr: "Nouvel article dans *EPJ E* : conception et optimisation de senseurs de contrainte auto-fonctionnalisants in situ."
+  url: https://doi.org/10.1140/epje/s10189-025-00550-y
+
+- date: 2026-01-01
+  text:
+    en: "Awarded a 20 k€ interlaboratory grant from IBPS for 2026–2027."
+    fr: "Lauréat d'un financement interlaboratoire IBPS de 20 k€ pour 2026-2027."
+
+- date: 2026-03-01
+  text:
+    en: "Invited to run an experimental workshop on stress-sensing droplets at the 2nd France-BioImaging Mechanobiology Working Group meeting."
+    fr: "Invité à animer un atelier expérimental sur les gouttes senseurs de contrainte au 2nd meeting du France-BioImaging Mechanobiology Working Group."
+
+- date: 2026-06-01
+  text:
+    en: "Lydia Kebbal has won an EDPIF doctoral fellowship to work on the mechanics of heterogeneous epithelial monolayers, co-supervised by Léa-Laetitia Pontani and myself. Congratulations to her!"
+    fr: "Lydia Kebbal a obtenu son financement de thèse EDPIF pour travailler sur la mécanique de monocouches épithéliales hétérogènes, en co-encadrement avec Léa-Laetitia Pontani et moi-même. Bravo à elle !"
