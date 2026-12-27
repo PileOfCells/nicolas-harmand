@@ -35,7 +35,7 @@ description: >-
   <ul class="conf-list">
     <li>
       <span class="conf-year">2026</span>
-      <span><strong>Rhéologie des cellules et des tissus</strong>, cours en ligne dans la série <em lang="en">AQV interdisciplinary online courses</em> du <a href="https://gdr-aqv.ijm.fr/" rel="noopener noreferrer" target="_blank">GDR AQV</a> (GDR 2108). <span class="course-links"><a href="https://drive.google.com/drive/folders/1ifL-uzEAfAPAfwi-Xpvji1MHQw8BY1aQ" rel="noopener noreferrer" target="_blank">Vidéo</a> <a href="https://drive.google.com/file/d/102zSBryY3kZPUatQ12kQhByL7cKD3kGi/view" rel="noopener noreferrer" target="_blank">Diapositives (PDF)</a></span></span>
+      <span><strong>Rhéologie des cellules et des tissus</strong>, cours en ligne dans la série <em lang="en">AQV interdisciplinary online courses</em> du <a href="https://gdr-aqv.ijm.fr/" rel="noopener noreferrer" target="_blank">GDR AQV</a> (GDR 2108). <span class="course-links"><a href="https://drive.google.com/file/d/1jpHqy4s4z4XawJF95G_b_JL_QcpAPzl8/view" rel="noopener noreferrer" target="_blank">Vidéo</a> <a href="https://drive.google.com/file/d/102zSBryY3kZPUatQ12kQhByL7cKD3kGi/view" rel="noopener noreferrer" target="_blank">Diapositives (PDF)</a></span></span>
     </li>
     <li>
       <span class="conf-year">2026</span>
