@@ -33,9 +33,11 @@ description: >-
 <section class="section">
   <h2 class="section-title">Cours et ateliers pour chercheurs</h2>
   <ul class="conf-list">
-    <li>
+    <li id="cours-rheologie">
       <span class="conf-year">2026</span>
-      <span><strong>Rhéologie des cellules et des tissus</strong>, cours en ligne dans la série <em lang="en">AQV interdisciplinary online courses</em> du <a href="https://gdr-aqv.ijm.fr/" rel="noopener noreferrer" target="_blank">GDR AQV</a> (GDR 2108). <span class="course-links"><a href="https://drive.google.com/file/d/1jpHqy4s4z4XawJF95G_b_JL_QcpAPzl8/view" rel="noopener noreferrer" target="_blank">Vidéo</a> <a href="{{ '/assets/docs/rheology-aqv-2026.pdf' | relative_url }}">Diapositives (PDF)</a></span></span>
+      <span><strong>Rhéologie des cellules et des tissus</strong>, cours en ligne dans la série <em lang="en">AQV interdisciplinary online courses</em> du <a href="https://gdr-aqv.ijm.fr/" rel="noopener noreferrer" target="_blank">GDR AQV</a> (GDR 2108). <span class="course-links"><a href="{{ '/assets/docs/rheology-aqv-2026.pdf' | relative_url }}">Diapositives (PDF)</a></span>
+        {%- include video.html name="rheology-aqv-2026" w=1280 h=618 sound=true label="Enregistrement du cours en ligne Rheology of cells and tissues, 26 minutes : diapositives dessinées à la main, avec le conférencier et des participants à la caméra" -%}
+      </span>
     </li>
     <li>
       <span class="conf-year">2026</span>

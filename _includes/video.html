@@ -2,10 +2,11 @@
   Vidéo scientifique auto-hébergée, lue à la demande (ni lecture automatique ni
   JavaScript). Fichiers : assets/video/<name>.mp4 et <name>.webp (affiche).
 
-  Paramètres : name, w, h, label (description pour les lecteurs d'écran).
+  Paramètres : name, w, h, label (description pour les lecteurs d'écran),
+               sound=true pour un cours : son actif, pas de lecture en boucle.
 {%- endcomment -%}
 {%- capture src %}{{ '/assets/video/' | relative_url }}{{ include.name }}{% endcapture -%}
-<video controls muted loop playsinline preload="none" width="{{ include.w }}" height="{{ include.h }}"
+<video controls{% unless include.sound %} muted loop{% endunless %} playsinline preload="none" width="{{ include.w }}" height="{{ include.h }}"
        poster="{{ src }}.webp" aria-label="{{ include.label | escape }}">
   <source src="{{ src }}.mp4" type="video/mp4">
 </video>
