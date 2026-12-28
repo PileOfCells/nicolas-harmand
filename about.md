@@ -77,7 +77,7 @@ description: >-
       <h2>Funding</h2>
       <ul class="bullet-list">
         <li><strong>2026: €20,000.</strong> Interlaboratory project grant, IBPS, for 2026–2027.</li>
-        <li><strong>2019.</strong> Six-month bridging postdoctoral contract, Labex <em>Who Am I?</em>, following a competitive application process.</li>
+        <li><strong>2019.</strong> Bridging postdoctoral contract, Labex <em>Who Am I?</em>, following a competitive application process.</li>
         <li><strong>2016.</strong> Three-year doctoral funding, awarded by competitive examination of the EDPIF doctoral school.</li>
       </ul>
     </div>

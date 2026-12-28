@@ -43,7 +43,7 @@ description: >-
   <h2 class="section-title">Ferrofluid droplets: from sensor to rheometer</h2>
   <div class="prose">
     <p class="status-label">{{ site.data.i18n[page.lang].preprint }}</p>
-    <p>A ferrofluid droplet can also be pulled by a magnetic field, which turns the sensor into a rheometer. The method exists but has spread little, because it requires dedicated equipment. With colleagues at the Laboratoire Jean Perrin and in Marie-Anne Breau's group, we designed a version any lab can reproduce: a 3D-printed module of motorised permanent magnets that sits on a standard microscope and comes off again, with droplets made from a commercial ferrofluid.</p>
+    <p>A ferrofluid droplet can also be pulled by a magnetic field, which turns the sensor into a rheometer. The method exists but has spread little, because it requires dedicated equipment. With colleagues at the Laboratoire Jean Perrin and in Marie Anne Breau's group, we designed a version any lab can reproduce: a 3D-printed module of motorised permanent magnets that sits on a standard microscope and comes off again, with droplets made from a commercial ferrofluid.</p>
 
     <figure class="figure figure--narrow">
       {%- include picture.html name="field-module" widths="560,1120" sizes="(max-width: 900px) 100vw, 560px" w=560 h=452 alt="3D view of the module on a microscope stage: a plate carrying two concentric rings of magnets under the objective, driven by two motors" -%}

@@ -8,7 +8,7 @@
 preprints:
   - year: 2026
     title: "Open-source design and methods for a wide use of ferrofluid droplets micro-rheology"
-    authors: "N. Harmand, C. Curantz, T. Panier, O. Vasiljevic, M.-A. Breau, L.-L. Pontani"
+    authors: "N. Harmand, C. Curantz, T. Panier, O. Vasiljevic, M. A. Breau, L.-L. Pontani"
     journal: "bioRxiv"
     ref: "2026.11.24.768889"
     doi: "10.64898/2026.11.24.768889"
@@ -22,7 +22,7 @@ preprints:
 articles:
   - year: 2026
     title: "Design and optimization of in situ self-functionalizing stress sensors"
-    authors: "O. Vasiljevic*, N. Harmand*, A. Hubert, L. Kebbal, V. Bormuth, C. Hayn, J. Fouchard, E. Wandersman, M.-A. Breau, L.-L. Pontani"
+    authors: "O. Vasiljevic*, N. Harmand*, A. Hubert, L. Kebbal, V. Bormuth, C. Hayn, J. Fouchard, E. Wandersman, M. A. Breau, L.-L. Pontani"
     journal: "The European Physical Journal E"
     ref: "49, 12"
     doi: "10.1140/epje/s10189-025-00550-y"

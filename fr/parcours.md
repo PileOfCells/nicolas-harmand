@@ -79,7 +79,7 @@ description: >-
       <h2>Financements</h2>
       <ul class="bullet-list">
         <li><strong>2026 : 20 000 €.</strong> Financement de projet interlaboratoire, IBPS, pour 2026-2027.</li>
-        <li><strong>2019.</strong> Contrat de transition post-doctorale de six mois, Labex <em lang="en">Who Am I?</em>, sur appel à projets.</li>
+        <li><strong>2019.</strong> Contrat de transition post-doctorale, Labex <em lang="en">Who Am I?</em>, sur appel à projets.</li>
         <li><strong>2016.</strong> Financement doctoral de trois ans, obtenu au concours de l'école doctorale EDPIF.</li>
       </ul>
     </div>

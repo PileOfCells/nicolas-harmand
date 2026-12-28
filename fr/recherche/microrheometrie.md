@@ -45,7 +45,7 @@ description: >-
   <h2 class="section-title">Gouttes de ferrofluide : du senseur au rhéomètre</h2>
   <div class="prose">
     <p class="status-label">{{ site.data.i18n[page.lang].preprint }}</p>
-    <p>Un champ magnétique peut en plus tirer sur une goutte de ferrofluide, ce qui transforme le senseur en rhéomètre. La méthode existe mais s'est peu diffusée, car elle demande un équipement dédié. Avec des collègues du Laboratoire Jean Perrin et de l'équipe de Marie-Anne Breau, nous en avons conçu une version que tout laboratoire peut reproduire : un module d'aimants permanents motorisés, imprimé en 3D, qui se pose sur un microscope standard et s'en retire, et des gouttes faites d'un ferrofluide commercial.</p>
+    <p>Un champ magnétique peut en plus tirer sur une goutte de ferrofluide, ce qui transforme le senseur en rhéomètre. La méthode existe mais s'est peu diffusée, car elle demande un équipement dédié. Avec des collègues du Laboratoire Jean Perrin et de l'équipe de Marie Anne Breau, nous en avons conçu une version que tout laboratoire peut reproduire : un module d'aimants permanents motorisés, imprimé en 3D, qui se pose sur un microscope standard et s'en retire, et des gouttes faites d'un ferrofluide commercial.</p>
 
     <figure class="figure figure--narrow">
       {%- include picture.html name="field-module" widths="560,1120" sizes="(max-width: 900px) 100vw, 560px" w=560 h=452 alt="Vue 3D du module sur la platine d'un microscope : une plaque portant deux anneaux d'aimants concentriques sous l'objectif, entraînés par deux moteurs" -%}
