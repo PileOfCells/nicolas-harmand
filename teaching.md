@@ -34,8 +34,8 @@ description: >-
   <ul class="conf-list">
     <li id="rheology-lecture">
       <span class="conf-year">2026</span>
-      <span><strong>Rheology of cells and tissues</strong>, online lecture in the <em>AQV interdisciplinary online courses</em> of the <a href="https://gdr-aqv.ijm.fr/" rel="noopener noreferrer" target="_blank">AQV research network</a> (GDR 2108). <span class="course-links"><a href="{{ '/assets/docs/rheology-aqv-2026.pdf' | relative_url }}">Slides (PDF)</a></span>
-        {%- include video.html name="rheology-aqv-2026" w=1280 h=618 sound=true label="Recording of the online lecture Rheology of cells and tissues, 26 minutes: hand-drawn slides, with the lecturer and participants on camera" -%}
+      <span><strong>Rheology of cells and tissues</strong>, online lecture in the <em>AQV interdisciplinary online courses</em> of the <a href="https://gdr-aqv.ijm.fr/" rel="noopener noreferrer" target="_blank">AQV research network</a> (GDR 2108). <span class="course-links"><a href="{{ '/assets/docs/rheology-aqv-2026.pdf' | relative_url }}">Slides (PDF)</a> <span class="note">Subtitles in English and French</span></span>
+        {%- include video.html name="rheology-aqv-2026" w=1280 h=618 sound=true subs="en,fr" label="Recording of the online lecture Rheology of cells and tissues, 26 minutes: hand-drawn slides, with the lecturer and participants on camera" -%}
       </span>
     </li>
     <li>

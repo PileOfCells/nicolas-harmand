@@ -1,0 +1,1123 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:04.180 line:1% position:58% size:80% align:center
+Merci Nicolas pour l'introduction.
+
+00:00:04.220 --> 00:00:08.620 line:1% position:58% size:80% align:center
+Nous allons donc parler de mécanique,
+et je suis convaincu
+
+00:00:08.660 --> 00:00:13.680 line:1% position:58% size:80% align:center
+que ce n'est pas un simple effet secondaire de la
+biologie, que ce soit pour des cellules souches
+
+00:00:13.720 --> 00:00:17.760 line:1% position:58% size:80% align:center
+dont le destin dépend de la rigidité
+du gel sur lequel elles reposent,
+
+00:00:17.800 --> 00:00:24.686 line:1% position:58% size:80% align:center
+ou pour chaque repli, élongation ou fermeture
+dans un embryon pendant la morphogenèse.
+
+00:00:25.000 --> 00:00:27.380 line:1% position:58% size:80% align:center
+C'est un matériau qui se
+déforme sous des forces.
+
+00:00:27.420 --> 00:00:31.260 line:1% position:58% size:80% align:center
+Nous allons donc aborder la rhéologie,
+
+00:00:31.500 --> 00:00:37.780 line:1% position:58% size:80% align:center
+qui cherche à comprendre comment un
+matériau se déforme sous des forces,
+
+00:00:37.920 --> 00:00:39.480 line:1% position:58% size:80% align:center
+surtout les matériaux complexes.
+
+00:00:39.520 --> 00:00:46.640 line:1% position:58% size:80% align:center
+Pour moi, le but de ce cours est de vous
+donner les concepts de base et le vocabulaire
+
+00:00:47.730 --> 00:00:53.130 line:1% position:58% size:80% align:center
+de la rhéologie, pour que le jargon ne soit plus un
+obstacle quand vous travaillez avec des physiciens.
+
+00:00:53.170 --> 00:00:59.910 line:1% position:58% size:80% align:center
+Il serait dommage qu'une collaboration soit freinée
+par un jargon technique qui n'est pas partagé.
+
+00:01:01.010 --> 00:01:05.870 line:1% position:58% size:80% align:center
+La question qui va nous
+guider pendant ce cours,
+
+00:01:05.910 --> 00:01:11.150 line:1% position:58% size:80% align:center
+et à laquelle nous essaierons de
+répondre à la fin, est la suivante :
+
+00:01:11.950 --> 00:01:15.050 line:1% position:58% size:80% align:center
+un tissu est-il un solide ou un liquide ?
+
+00:01:15.740 --> 00:01:23.260 line:1% position:58% size:80% align:center
+Je vais vous montrer le cadre dans lequel
+un physicien répond à ce genre de question.
+
+00:01:23.790 --> 00:01:28.390 line:1% position:58% size:80% align:center
+Je voudrais d'abord partir
+des concepts de base.
+
+00:01:28.610 --> 00:01:33.690 line:1% position:58% size:80% align:center
+Je viens de vous parler de
+forces et de déformation.
+
+00:01:34.230 --> 00:01:36.850 line:1% position:58% size:80% align:center
+Ces deux notions sont assez intuitives.
+
+00:01:36.890 --> 00:01:38.770 line:1% position:58% size:80% align:center
+La force, c'est à quel point on tire.
+
+00:01:38.810 --> 00:01:47.210 line:1% position:58% size:80% align:center
+Imaginez que vous tirez avec
+une force F sur ce matériau.
+
+00:01:47.530 --> 00:01:52.190 line:1% position:58% size:80% align:center
+Disons que vous tirez sur un élastique.
+
+00:01:52.690 --> 00:01:54.230 line:1% position:58% size:80% align:center
+Que se passe-t-il ?
+
+00:01:54.670 --> 00:01:56.045 line:1% position:58% size:80% align:center
+Je le dessine en bleu.
+
+00:01:56.090 --> 00:01:58.590 line:1% position:58% size:80% align:center
+Il va se déformer.
+
+00:01:59.890 --> 00:02:03.490 line:1% position:58% size:80% align:center
+On obtient une nouvelle longueur, comme ceci,
+
+00:02:04.410 --> 00:02:09.670 line:1% position:58% size:80% align:center
+que l'on peut quantifier :
+on appelle cet allongement ΔL.
+
+00:02:10.250 --> 00:02:16.992 line:1% position:58% size:80% align:center
+On peut le mesurer. Et ceci, pardon,
+c'est la longueur initiale L.
+
+00:02:18.950 --> 00:02:27.690 line:1% position:58% size:80% align:center
+Imaginez maintenant que vous tirez sur
+deux élastiques côte à côte, comme ceci.
+
+00:02:29.260 --> 00:02:36.700 line:1% position:58% size:80% align:center
+Et vous voulez obtenir la
+même déformation qu'avant,
+
+00:02:37.830 --> 00:02:40.350 line:1% position:58% size:80% align:center
+donc le même ΔL, comme cela.
+
+00:02:41.470 --> 00:02:47.920 line:1% position:58% size:80% align:center
+Si vous voulez ce ΔL,
+en partant d'une longueur L,
+
+00:02:48.380 --> 00:02:52.060 line:1% position:58% size:80% align:center
+comme vous tirez sur deux élastiques,
+
+00:02:52.100 --> 00:02:56.850 line:1% position:58% size:80% align:center
+il vous faudra évidemment une force 2F.
+
+00:02:56.890 --> 00:02:58.550 line:1% position:58% size:80% align:center
+Deux fois la force.
+
+00:02:58.890 --> 00:03:08.090 line:1% position:58% size:80% align:center
+C'est parce que la surface,
+ou le nombre d'élastiques si vous voulez,
+
+00:03:08.880 --> 00:03:13.900 line:1% position:58% size:80% align:center
+que l'on appelle S ici, vaut 2S :
+c'est la surface sur laquelle vous tirez.
+
+00:03:14.320 --> 00:03:18.960 line:1% position:58% size:80% align:center
+Pour deux élastiques, il faut
+donc tirer deux fois plus fort.
+
+00:03:19.260 --> 00:03:22.300 line:1% position:58% size:80% align:center
+C'est assez intuitif, non ?
+
+00:03:22.800 --> 00:03:27.220 line:1% position:58% size:80% align:center
+Et si vous avez le même élastique,
+mais deux fois plus long,
+
+00:03:27.500 --> 00:03:31.900 line:1% position:58% size:80% align:center
+on part donc d'une longueur 2L,
+
+00:03:32.160 --> 00:03:35.200 line:1% position:58% size:80% align:center
+et on tire dessus, toujours avec une force F.
+
+00:03:35.750 --> 00:03:42.620 line:1% position:58% size:80% align:center
+Eh bien, on aura ici un allongement
+
+00:03:42.660 --> 00:03:50.560 line:1% position:58% size:80% align:center
+deux fois plus grand, car chacun
+des élastiques va s'allonger
+
+00:03:50.620 --> 00:03:56.200 line:1% position:58% size:80% align:center
+de ΔL. On a donc ici 2ΔL.
+
+00:03:56.840 --> 00:04:00.000 line:1% position:58% size:80% align:center
+Voilà pour les bases.
+
+00:04:00.400 --> 00:04:05.700 line:1% position:58% size:80% align:center
+Mais en tant que physiciens, ce que
+nous voulons, ce sont des grandeurs
+
+00:04:06.630 --> 00:04:12.666 line:1% position:58% size:80% align:center
+qui se conservent dans le plus grand nombre
+possible d'expériences et de situations.
+
+00:04:12.870 --> 00:04:20.530 line:1% position:58% size:80% align:center
+C'est pourquoi, au lieu de
+la force, plus intuitive,
+
+00:04:20.930 --> 00:04:30.430 line:1% position:58% size:80% align:center
+on travaille presque toujours en mécanique
+avec une grandeur réduite, appelée σ :
+
+00:04:30.750 --> 00:04:37.240 line:1% position:58% size:80% align:center
+la force divisée par la surface.
+C'est la contrainte (« stress »).
+
+00:04:37.620 --> 00:04:43.250 line:1% position:58% size:80% align:center
+Voilà pourquoi nous, physiciens,
+embêtons tout le monde avec la contrainte
+
+00:04:43.290 --> 00:04:46.353 line:1% position:58% size:80% align:center
+plutôt qu'avec la notion
+plus intuitive de force.
+
+00:04:46.840 --> 00:04:52.900 line:1% position:58% size:80% align:center
+La contrainte est très pratique,
+comme vous le voyez : quelle que soit la surface
+
+00:04:52.940 --> 00:04:56.940 line:1% position:58% size:80% align:center
+de l'échantillon, ou le nombre
+d'élastiques si vous voulez,
+
+00:04:57.200 --> 00:05:02.040 line:1% position:58% size:80% align:center
+une contrainte donnée
+produit la même déformation,
+
+00:05:03.360 --> 00:05:10.418 line:1% position:58% size:80% align:center
+toutes choses égales par ailleurs. Elle décrit donc
+de façon plus universelle la mécanique des objets.
+
+00:05:10.520 --> 00:05:18.471 line:1% position:58% size:80% align:center
+De même pour la longueur : un élastique deux
+fois plus long s'allonge deux fois plus.
+
+00:05:18.560 --> 00:05:26.200 line:1% position:58% size:80% align:center
+On définit donc ici la déformation,
+qui est ΔL sur L.
+
+00:05:27.840 --> 00:05:29.965 line:1% position:58% size:80% align:center
+C'est la déformation (« strain »).
+
+00:05:30.830 --> 00:05:36.710 line:1% position:58% size:80% align:center
+On la préfère en général au simple
+allongement, mesuré comme une longueur,
+
+00:05:36.750 --> 00:05:40.350 line:1% position:58% size:80% align:center
+en microns pour votre échantillon
+par exemple, car là encore
+
+00:05:40.390 --> 00:05:42.530 line:1% position:58% size:80% align:center
+elle décrit le matériau lui-même
+
+00:05:42.570 --> 00:05:48.770 line:1% position:58% size:80% align:center
+et pas seulement une situation
+particulière, avec sa géométrie.
+
+00:05:49.070 --> 00:05:56.139 line:1% position:58% size:80% align:center
+Ces grandeurs sont plus universelles :
+elles décrivent davantage d'expériences.
+
+00:05:56.500 --> 00:06:01.420 line:1% position:58% size:80% align:center
+C'était le point de départ :
+je voulais expliquer pourquoi on s'embête
+
+00:06:01.460 --> 00:06:06.000 line:1% position:58% size:80% align:center
+avec la contrainte et la déformation plutôt
+qu'avec les forces et les déplacements.
+
+00:06:06.040 --> 00:06:12.400 line:1% position:58% size:80% align:center
+Maintenant que c'est clair, j'espère,
+nous allons regarder, disons,
+
+00:06:12.520 --> 00:06:18.160 line:1% position:58% size:80% align:center
+la grammaire de la rhéologie, et ce que l'on
+peut construire avec des éléments simples.
+
+00:06:19.180 --> 00:06:22.760 line:1% position:58% size:80% align:center
+Les deux comportements canoniques
+
+00:06:22.800 --> 00:06:28.220 line:1% position:58% size:80% align:center
+sont le solide élastique
+et le liquide visqueux.
+
+00:06:29.840 --> 00:06:36.380 line:1% position:58% size:80% align:center
+Dans les schémas rhéologiques, le solide élastique
+est représenté comme ceci, par un ressort.
+
+00:06:36.900 --> 00:06:41.270 line:1% position:58% size:80% align:center
+Et le liquide visqueux, ici, comme cela,
+par un amortisseur (« dashpot »).
+
+00:06:41.310 --> 00:06:43.685 line:1% position:58% size:80% align:center
+C'est comme un piston, si vous voulez.
+
+00:06:43.920 --> 00:06:48.560 line:1% position:58% size:80% align:center
+Pour comprendre intuitivement
+leur comportement,
+
+00:06:49.140 --> 00:06:53.010 line:1% position:58% size:80% align:center
+nous allons faire une petite expérience de
+fluage-recouvrance (« creep and recovery »).
+
+00:06:53.050 --> 00:06:59.390 line:1% position:58% size:80% align:center
+On commence par le chargement,
+la contrainte σ au cours du temps.
+
+00:06:59.530 --> 00:07:03.715 line:1% position:58% size:80% align:center
+Elle est à zéro, puis elle monte
+jusqu'à une certaine valeur.
+
+00:07:03.950 --> 00:07:08.990 line:1% position:58% size:80% align:center
+Elle garde ensuite une valeur
+constante (mon trait tremble un peu,
+
+00:07:09.150 --> 00:07:15.270 line:1% position:58% size:80% align:center
+mais imaginez-la constante),
+que l'on appelle ici σ₀,
+
+00:07:15.450 --> 00:07:18.700 line:1% position:58% size:80% align:center
+puis elle revient à zéro au
+bout d'un certain temps.
+
+00:07:19.330 --> 00:07:27.480 line:1% position:58% size:80% align:center
+C'est ce qu'on appelle en mécanique un
+essai de fluage, puis de recouvrance.
+
+00:07:28.390 --> 00:07:34.010 line:1% position:58% size:80% align:center
+Le ressort, le matériau élastique,
+a un comportement très simple.
+
+00:07:34.620 --> 00:07:36.745 line:1% position:58% size:80% align:center
+Au début, il ne se passe rien.
+
+00:07:36.860 --> 00:07:42.173 line:1% position:58% size:80% align:center
+Ici, on regarde la déformation au cours
+du temps pendant cette expérience.
+
+00:07:42.350 --> 00:07:44.710 line:1% position:58% size:80% align:center
+Puis il se déforme instantanément.
+
+00:07:45.210 --> 00:07:46.710 line:1% position:58% size:80% align:center
+C'est très important.
+
+00:07:47.150 --> 00:07:57.210 line:1% position:58% size:80% align:center
+C'est une déformation instantanée. Ensuite,
+il garde cette déformation constante,
+
+00:07:57.510 --> 00:08:04.391 line:1% position:58% size:80% align:center
+et il revient à zéro, là aussi instantanément :
+voilà les deux transitions.
+
+00:08:06.230 --> 00:08:08.610 line:1% position:58% size:80% align:center
+Et de combien se déforme-t-il ?
+
+00:08:08.830 --> 00:08:12.450 line:1% position:58% size:80% align:center
+Cela dépend de la rigidité
+de ce matériau élastique.
+
+00:08:12.490 --> 00:08:19.160 line:1% position:58% size:80% align:center
+Ici, elle est caractérisée
+par E, le module d'Young.
+
+00:08:21.030 --> 00:08:26.010 line:1% position:58% size:80% align:center
+Ce module d'Young vous dit de combien
+le matériau élastique se déforme.
+
+00:08:26.050 --> 00:08:32.170 line:1% position:58% size:80% align:center
+Ici, cette valeur de déformation est
+σ₀ divisée par le module d'Young.
+
+00:08:32.730 --> 00:08:36.612 line:1% position:58% size:80% align:center
+Plus la contrainte est forte,
+plus il se déforme.
+
+00:08:36.670 --> 00:08:42.350 line:1% position:58% size:80% align:center
+Plus le module d'Young est grand, moins il se
+déforme : plus il est rigide, si vous voulez.
+
+00:08:42.390 --> 00:08:45.330 line:1% position:58% size:80% align:center
+Et ce qu'il faut aussi avoir en tête
+
+00:08:45.370 --> 00:08:50.340 line:1% position:58% size:80% align:center
+pour ce matériau élastique,
+c'est qu'ici la recouvrance est totale.
+
+00:08:50.880 --> 00:08:57.992 line:1% position:58% size:80% align:center
+Il restitue toute l'énergie que vous lui avez
+donnée quand vous relâchez la contrainte.
+
+00:08:59.560 --> 00:09:02.260 line:1% position:58% size:80% align:center
+Passons maintenant au liquide visqueux.
+
+00:09:02.760 --> 00:09:10.842 line:1% position:58% size:80% align:center
+Dans la vie courante, c'est le
+liquide habituel : l'eau, le miel
+
+00:09:10.900 --> 00:09:15.300 line:1% position:58% size:80% align:center
+si vous voulez un exemple plus visqueux,
+ou n'importe quelle huile.
+
+00:09:15.660 --> 00:09:21.914 line:1% position:58% size:80% align:center
+Et nous allons faire ensemble la même
+expérience de fluage-recouvrance.
+
+00:09:23.080 --> 00:09:28.560 line:1% position:58% size:80% align:center
+Pour le liquide visqueux,
+la déformation se comporte tout autrement.
+
+00:09:28.980 --> 00:09:35.140 line:1% position:58% size:80% align:center
+D'abord, quand on applique la contrainte,
+il n'y a pas de déformation instantanée.
+
+00:09:35.360 --> 00:09:38.640 line:1% position:58% size:80% align:center
+Aucune déformation instantanée :
+c'est très important à voir.
+
+00:09:38.680 --> 00:09:41.480 line:1% position:58% size:80% align:center
+C'est ce qui le distingue
+nettement du matériau élastique.
+
+00:09:41.520 --> 00:09:45.420 line:1% position:58% size:80% align:center
+Mais ensuite il s'écoule progressivement,
+de façon linéaire.
+
+00:09:46.200 --> 00:09:50.900 line:1% position:58% size:80% align:center
+Et à la fin, là encore,
+la déformation ne change plus.
+
+00:09:51.060 --> 00:09:52.740 line:1% position:58% size:80% align:center
+Il conserve sa déformation.
+
+00:09:52.780 --> 00:10:00.360 line:1% position:58% size:80% align:center
+Donc ici, en fait, il reste déformé.
+
+00:10:03.310 --> 00:10:08.134 line:1% position:58% size:80% align:center
+On finit avec une déformation
+permanente, irréversible.
+
+00:10:08.310 --> 00:10:13.980 line:1% position:58% size:80% align:center
+Ce liquide visqueux est caractérisé par
+
+00:10:14.340 --> 00:10:20.680 line:1% position:58% size:80% align:center
+sa viscosité η, que l'on note aussi parfois μ.
+
+00:10:21.520 --> 00:10:26.640 line:1% position:58% size:80% align:center
+Cette viscosité vous dit à quelle vitesse,
+avec quelle facilité le liquide s'écoule.
+
+00:10:26.680 --> 00:10:33.540 line:1% position:58% size:80% align:center
+Si l'on regarde la pente,
+juste là, elle est égale à
+
+00:10:34.330 --> 00:10:45.010 line:1% position:58% size:80% align:center
+σ₀ (plus la contrainte est forte, plus l'écoulement
+est rapide) divisée par η, la viscosité.
+
+00:10:45.410 --> 00:10:50.790 line:1% position:58% size:80% align:center
+Vous voyez, comme pour le solide élastique,
+on a le même genre de relation,
+
+00:10:51.170 --> 00:10:56.170 line:1% position:58% size:80% align:center
+mais avec la pente, c'est-à-dire la
+vitesse d'écoulement du liquide visqueux.
+
+00:10:57.990 --> 00:11:03.630 line:1% position:58% size:80% align:center
+Avec cela, vous avez les
+deux briques canoniques
+
+00:11:03.670 --> 00:11:08.232 line:1% position:58% size:80% align:center
+qui permettent de construire presque
+tous les comportements rhéologiques.
+
+00:11:09.360 --> 00:11:12.423 line:1% position:58% size:80% align:center
+Passons à des choses un peu plus compliquées.
+
+00:11:12.540 --> 00:11:17.200 line:1% position:58% size:80% align:center
+Nous pouvons maintenant commencer à
+décrire des échantillons biologiques.
+
+00:11:18.560 --> 00:11:23.069 line:1% position:58% size:80% align:center
+On commence par quelque chose d'assez
+simple : le modèle de Maxwell.
+
+00:11:23.300 --> 00:11:27.070 line:1% position:58% size:80% align:center
+Le modèle de Maxwell décrit
+un fluide viscoélastique.
+
+00:11:27.110 --> 00:11:33.750 line:1% position:58% size:80% align:center
+On met en série un ressort et un amortisseur.
+
+00:11:34.900 --> 00:11:37.880 line:1% position:58% size:80% align:center
+Les deux sont donc en série.
+
+00:11:38.160 --> 00:11:48.840 line:1% position:58% size:80% align:center
+Comme pour les élastiques tout à l'heure :
+puisqu'ils sont en série, leurs déformations s'ajoutent.
+
+00:11:51.180 --> 00:11:55.160 line:1% position:58% size:80% align:center
+On peut donc écrire que la déformation totale
+
+00:11:55.200 --> 00:12:01.260 line:1% position:58% size:80% align:center
+du fluide de Maxwell est
+la déformation du ressort
+
+00:12:02.040 --> 00:12:05.640 line:1% position:58% size:80% align:center
+plus la déformation de l'amortisseur.
+
+00:12:06.640 --> 00:12:12.900 line:1% position:58% size:80% align:center
+Honnêtement, je pourrais m'arrêter là,
+parce que vous pouvez vous-mêmes
+
+00:12:13.100 --> 00:12:17.960 line:1% position:58% size:80% align:center
+construire la réponse en
+fluage-recouvrance du fluide de Maxwell.
+
+00:12:18.140 --> 00:12:19.990 line:1% position:58% size:80% align:center
+Nous allons le faire ensemble.
+
+00:12:20.030 --> 00:12:25.150 line:1% position:58% size:80% align:center
+Vous voyez, comme c'est simplement
+la somme des deux déformations,
+
+00:12:25.510 --> 00:12:28.530 line:1% position:58% size:80% align:center
+on reprend cette expérience
+de fluage-recouvrance.
+
+00:12:28.570 --> 00:12:33.230 line:1% position:58% size:80% align:center
+Commençons par la réponse du solide élastique.
+
+00:12:33.890 --> 00:12:36.430 line:1% position:58% size:80% align:center
+Elle est comme ceci, on l'a vu tout à l'heure.
+
+00:12:36.470 --> 00:12:37.845 line:1% position:58% size:80% align:center
+Voilà pour le ressort.
+
+00:12:41.530 --> 00:12:47.890 line:1% position:58% size:80% align:center
+Puis on a la réponse de l'amortisseur,
+donc du liquide visqueux.
+
+00:12:48.050 --> 00:12:52.030 line:1% position:58% size:80% align:center
+Le liquide visqueux, on l'a vu,
+se comporte comme cela,
+
+00:12:52.250 --> 00:12:54.150 line:1% position:58% size:80% align:center
+puis la déformation reste permanente.
+
+00:12:54.190 --> 00:12:58.820 line:1% position:58% size:80% align:center
+Voilà la réponse de l'amortisseur.
+
+00:12:59.820 --> 00:13:05.360 line:1% position:58% size:80% align:center
+Et maintenant, il suffit
+d'additionner les deux. Très facile.
+
+00:13:06.730 --> 00:13:11.990 line:1% position:58% size:80% align:center
+La réponse est d'abord une augmentation
+instantanée de la déformation.
+
+00:13:13.230 --> 00:13:19.190 line:1% position:58% size:80% align:center
+Ensuite, l'écoulement se poursuit et la
+déformation augmente linéairement avec le temps.
+
+00:13:19.810 --> 00:13:25.290 line:1% position:58% size:80% align:center
+À la fin, une partie de la déformation
+est relâchée, à cause du ressort,
+
+00:13:25.330 --> 00:13:29.370 line:1% position:58% size:80% align:center
+et l'on arrive à cette valeur de déformation.
+
+00:13:30.680 --> 00:13:40.190 line:1% position:58% size:80% align:center
+Ici, cette augmentation instantanée de
+la déformation au début du chargement,
+
+00:13:40.230 --> 00:13:48.830 line:1% position:58% size:80% align:center
+du fluage, est égale à ce qui est relâché,
+cette partie-là, qui vaut σ₀ sur E.
+
+00:13:50.620 --> 00:13:55.183 line:1% position:58% size:80% align:center
+Avec le modèle de Maxwell, il suffit
+donc d'additionner les déformations.
+
+00:13:56.900 --> 00:13:59.900 line:1% position:58% size:80% align:center
+C'est donc très, très simple,
+au bout du compte.
+
+00:14:00.050 --> 00:14:05.790 line:1% position:58% size:80% align:center
+Nous allons maintenant analyser ce
+genre de comportement complexe,
+
+00:14:05.830 --> 00:14:08.590 line:1% position:58% size:80% align:center
+et essayer de le ramener à des
+comportements encore plus simples.
+
+00:14:08.630 --> 00:14:13.567 line:1% position:58% size:80% align:center
+Nous aimons toujours revenir aux cas les
+plus simples que l'on puisse imaginer.
+
+00:14:13.980 --> 00:14:16.960 line:1% position:58% size:80% align:center
+Pour cela, je vais introduire sans
+doute la chose la plus importante
+
+00:14:17.000 --> 00:14:22.320 line:1% position:58% size:80% align:center
+de tout ce cours : un temps caractéristique
+
+00:14:22.360 --> 00:14:28.180 line:1% position:58% size:80% align:center
+du matériau. Et ici, le temps
+caractéristique du matériau,
+
+00:14:28.220 --> 00:14:33.230 line:1% position:58% size:80% align:center
+que j'appelle τ, vaut η, la viscosité, sur E.
+
+00:14:33.390 --> 00:14:39.223 line:1% position:58% size:80% align:center
+η est la viscosité de l'amortisseur,
+et E le module d'Young de l'élément élastique.
+
+00:14:39.530 --> 00:14:49.910 line:1% position:58% size:80% align:center
+Ce temps caractéristique, que l'on appelle
+dans ce cas précis temps de relaxation,
+
+00:14:51.480 --> 00:14:56.780 line:1% position:58% size:80% align:center
+gouverne en fait tout le
+comportement de notre matériau.
+
+00:14:57.640 --> 00:14:59.380 line:1% position:58% size:80% align:center
+Faisons une expérience de pensée.
+
+00:14:59.420 --> 00:15:02.200 line:1% position:58% size:80% align:center
+Reprenons la fonction de fluage-recouvrance.
+
+00:15:02.240 --> 00:15:06.860 line:1% position:58% size:80% align:center
+Imaginons maintenant un
+fluage extrêmement court.
+
+00:15:07.360 --> 00:15:10.970 line:1% position:58% size:80% align:center
+Je le dessine comme ceci, en rose.
+
+00:15:12.470 --> 00:15:16.530 line:1% position:58% size:80% align:center
+Le fluage est extrêmement court.
+Quelle serait la réponse ?
+
+00:15:16.570 --> 00:15:18.450 line:1% position:58% size:80% align:center
+Très facile, faites-le avec moi.
+
+00:15:18.490 --> 00:15:22.690 line:1% position:58% size:80% align:center
+D'abord rien, puis une déformation
+élastique instantanée.
+
+00:15:23.210 --> 00:15:27.085 line:1% position:58% size:80% align:center
+Ensuite, il s'écoule pendant
+un temps très court,
+
+00:15:27.200 --> 00:15:33.080 line:1% position:58% size:80% align:center
+à cause de l'amortisseur,
+puis revient à une valeur proche de zéro.
+
+00:15:33.600 --> 00:15:42.240 line:1% position:58% size:80% align:center
+Vous voyez que c'est pour l'essentiel
+le comportement d'un solide élastique.
+
+00:15:42.480 --> 00:15:48.700 line:1% position:58% size:80% align:center
+Ainsi, quand le temps typique de
+l'expérience est beaucoup plus court que
+
+00:15:48.740 --> 00:15:55.660 line:1% position:58% size:80% align:center
+le temps caractéristique de votre
+système, le fluide de Maxwell
+
+00:15:56.850 --> 00:16:00.910 line:1% position:58% size:80% align:center
+se comporte comme un solide.
+
+00:16:03.140 --> 00:16:07.240 line:1% position:58% size:80% align:center
+À l'inverse, on peut faire
+l'autre expérience :
+
+00:16:07.280 --> 00:16:11.840 line:1% position:58% size:80% align:center
+un fluage qui dure indéfiniment.
+
+00:16:12.920 --> 00:16:23.620 line:1% position:58% size:80% align:center
+On repart du chargement instantané de
+la partie élastique, puis on continue,
+
+00:16:23.660 --> 00:16:25.440 line:1% position:58% size:80% align:center
+encore et encore, indéfiniment.
+
+00:16:25.480 --> 00:16:30.600 line:1% position:58% size:80% align:center
+Et à la fin, la déformation chute un peu,
+
+00:16:30.840 --> 00:16:33.120 line:1% position:58% size:80% align:center
+du même saut qu'au début.
+
+00:16:33.660 --> 00:16:37.740 line:1% position:58% size:80% align:center
+Mais vous voyez que si l'on
+continue très, très longtemps
+
+00:16:37.780 --> 00:16:43.880 line:1% position:58% size:80% align:center
+à charger le fluide de Maxwell
+avec cette fonction de fluage,
+
+00:16:44.200 --> 00:16:50.370 line:1% position:58% size:80% align:center
+toute la déformation qui vient du ressort
+
+00:16:50.670 --> 00:16:55.290 line:1% position:58% size:80% align:center
+est ridiculement petite par
+rapport à la déformation
+
+00:16:55.330 --> 00:16:59.150 line:1% position:58% size:80% align:center
+qui vient, elle, de l'élément fluide.
+
+00:16:59.410 --> 00:17:05.270 line:1% position:58% size:80% align:center
+Ce matériau se comporte donc,
+au bout du compte, comme un liquide.
+
+00:17:05.630 --> 00:17:10.470 line:1% position:58% size:80% align:center
+Quand l'échelle de temps de votre expérience
+est beaucoup plus grande que le temps
+
+00:17:10.510 --> 00:17:20.690 line:1% position:58% size:80% align:center
+caractéristique du système, ce temps de relaxation,
+alors il s'écoule comme un liquide.
+
+00:17:21.270 --> 00:17:27.050 line:1% position:58% size:80% align:center
+Voilà comment on utilise les temps
+caractéristiques en rhéologie :
+
+00:17:27.090 --> 00:17:32.230 line:1% position:58% size:80% align:center
+pour passer d'un comportement complexe à
+un comportement plus simple, canonique,
+
+00:17:32.270 --> 00:17:36.582 line:1% position:58% size:80% align:center
+avec lequel on travaille très bien,
+pour la modélisation par exemple.
+
+00:17:41.570 --> 00:17:46.570 line:1% position:58% size:80% align:center
+Une autre façon de construire un élément
+viscoélastique est le modèle de Kelvin-Voigt.
+
+00:17:46.610 --> 00:17:47.730 line:1% position:58% size:80% align:center
+Ici, en parallèle.
+
+00:17:47.770 --> 00:17:51.390 line:1% position:58% size:80% align:center
+Je n'ai pas le temps de le détailler,
+mais vous savez tout ce qu'il faut,
+
+00:17:51.430 --> 00:17:53.743 line:1% position:58% size:80% align:center
+vous pouvez donc le faire vous-mêmes.
+
+00:17:53.830 --> 00:17:57.710 line:1% position:58% size:80% align:center
+On a vu au début comment cela marche
+avec deux élastiques en parallèle.
+
+00:17:57.750 --> 00:18:04.510 line:1% position:58% size:80% align:center
+Si vous voulez, on pourra y
+revenir ensuite plus en détail.
+
+00:18:05.030 --> 00:18:09.460 line:1% position:58% size:80% align:center
+Kelvin-Voigt est donc une autre façon de
+construire un matériau viscoélastique,
+
+00:18:09.500 --> 00:18:12.438 line:1% position:58% size:80% align:center
+avec des propriétés différentes, bien sûr.
+
+00:18:14.090 --> 00:18:18.550 line:1% position:58% size:80% align:center
+Pour finir, il ne me reste pas
+beaucoup de temps, mais je voulais
+
+00:18:18.590 --> 00:18:22.950 line:1% position:58% size:80% align:center
+dire un mot de la plasticité,
+la plasticité mécanique.
+
+00:18:23.110 --> 00:18:28.530 line:1% position:58% size:80% align:center
+Je sais qu'en biologie la plasticité
+est une notion très différente, mais
+
+00:18:28.570 --> 00:18:34.820 line:1% position:58% size:80% align:center
+en mécanique, elle désigne
+un comportement rhéologique
+
+00:18:34.860 --> 00:18:38.540 line:1% position:58% size:80% align:center
+qui n'est ni de l'élasticité,
+ni de la viscosité.
+
+00:18:39.000 --> 00:18:43.440 line:1% position:58% size:80% align:center
+Et ce qu'il faut retenir,
+le mot le plus important
+
+00:18:43.480 --> 00:18:47.480 line:1% position:58% size:80% align:center
+pour la plasticité, c'est qu'elle
+est caractérisée par un seuil.
+
+00:18:48.120 --> 00:18:51.682 line:1% position:58% size:80% align:center
+La plasticité signifie que
+le comportement change
+
+00:18:53.900 --> 00:18:58.720 line:1% position:58% size:80% align:center
+au-delà d'une certaine valeur du chargement,
+de la contrainte appliquée.
+
+00:18:59.000 --> 00:19:06.300 line:1% position:58% size:80% align:center
+Cette valeur critique s'appelle la contrainte
+seuil (« yield stress »), notée ici σy.
+
+00:19:07.000 --> 00:19:10.020 line:1% position:58% size:80% align:center
+Prenons un cas simple.
+
+00:19:10.140 --> 00:19:14.640 line:1% position:58% size:80% align:center
+Je vais vite, mais vous maîtrisez maintenant
+cette expérience de fluage-recouvrance,
+
+00:19:14.680 --> 00:19:17.920 line:1% position:58% size:80% align:center
+je peux donc me le permettre.
+Disons que l'on a un matériau élastique
+
+00:19:17.960 --> 00:19:21.898 line:1% position:58% size:80% align:center
+qui devient plastique au-delà
+d'un certain seuil de contrainte.
+
+00:19:22.300 --> 00:19:26.620 line:1% position:58% size:80% align:center
+En dessous du seuil, ici,
+vous voyez que σ₀ est inférieure à σy,
+
+00:19:26.660 --> 00:19:30.800 line:1% position:58% size:80% align:center
+la contrainte seuil.
+C'est un matériau élastique,
+
+00:19:30.840 --> 00:19:33.920 line:1% position:58% size:80% align:center
+il se comporte donc comme cela.
+
+00:19:34.120 --> 00:19:38.820 line:1% position:58% size:80% align:center
+Pas de difficulté,
+et cette valeur est σ₀ sur E.
+
+00:19:39.580 --> 00:19:44.620 line:1% position:58% size:80% align:center
+Mais si l'on est au-dessus de la
+contrainte seuil, avec, disons,
+
+00:19:44.900 --> 00:19:50.000 line:1% position:58% size:80% align:center
+un matériau élastoplastique,
+alors on peut avoir une augmentation.
+
+00:19:50.260 --> 00:19:52.660 line:1% position:58% size:80% align:center
+Oups, pardon, c'est un peu trop.
+
+00:19:53.790 --> 00:19:57.550 line:1% position:58% size:80% align:center
+La déformation augmente beaucoup.
+
+00:19:59.020 --> 00:20:03.360 line:1% position:58% size:80% align:center
+Comme pour un matériau élastique,
+mais il ne récupère pas complètement.
+
+00:20:03.400 --> 00:20:06.340 line:1% position:58% size:80% align:center
+Et cette partie-là est en fait,
+
+00:20:08.020 --> 00:20:10.920 line:1% position:58% size:80% align:center
+disons, une déformation permanente.
+
+00:20:11.300 --> 00:20:15.780 line:1% position:58% size:80% align:center
+On peut l'appeler comme cela :
+déformation permanente.
+
+00:20:17.350 --> 00:20:23.130 line:1% position:58% size:80% align:center
+C'est la part de la plasticité
+
+00:20:23.170 --> 00:20:26.170 line:1% position:58% size:80% align:center
+dans la déformation du matériau.
+
+00:20:26.650 --> 00:20:29.630 line:1% position:58% size:80% align:center
+C'était donc un aperçu
+rapide de la plasticité.
+
+00:20:29.970 --> 00:20:36.010 line:1% position:58% size:80% align:center
+Il y a beaucoup de subtilités autour de cette
+notion, mais pour vous donner l'essentiel,
+
+00:20:36.210 --> 00:20:40.230 line:1% position:58% size:80% align:center
+elle est définie par un seuil
+et une déformation permanente,
+
+00:20:40.450 --> 00:20:43.575 line:1% position:58% size:80% align:center
+une certaine irréversibilité
+qui lui est associée.
+
+00:20:45.080 --> 00:20:48.955 line:1% position:58% size:80% align:center
+Voilà, j'arrive à peu près à la fin du cours.
+
+00:20:49.440 --> 00:20:52.600 line:1% position:58% size:80% align:center
+Je vous ai donné tous les concepts
+clés dont vous avez besoin.
+
+00:20:52.640 --> 00:20:58.060 line:1% position:58% size:80% align:center
+Mais pour finir, s'il me reste
+deux minutes, je voudrais
+
+00:20:58.100 --> 00:21:02.220 line:1% position:58% size:80% align:center
+vous faire entrer dans l'état d'esprit
+
+00:21:02.260 --> 00:21:07.910 line:1% position:58% size:80% align:center
+d'un physicien qui se trouve,
+dans une expérience, face
+
+00:21:07.950 --> 00:21:11.763 line:1% position:58% size:80% align:center
+à un matériau complexe dont il
+doit connaître la rhéologie.
+
+00:21:12.060 --> 00:21:16.820 line:1% position:58% size:80% align:center
+Vous n'en savez rien au départ,
+mais vous voulez mieux le comprendre.
+
+00:21:17.340 --> 00:21:21.380 line:1% position:58% size:80% align:center
+Vous allez donc mesurer ses
+propriétés rhéologiques,
+
+00:21:21.420 --> 00:21:27.040 line:1% position:58% size:80% align:center
+ses propriétés mécaniques,
+mais en tant que physicien,
+
+00:21:27.260 --> 00:21:29.800 line:1% position:58% size:80% align:center
+vous aurez tout de suite deux choses en tête.
+
+00:21:29.840 --> 00:21:32.430 line:1% position:58% size:80% align:center
+Vous serez dans cet espace à deux dimensions :
+
+00:21:32.470 --> 00:21:35.690 line:1% position:58% size:80% align:center
+d'un côté l'échelle de temps
+d'observation, très importante,
+
+00:21:35.730 --> 00:21:40.330 line:1% position:58% size:80% align:center
+avec tous ces temps caractéristiques,
+et de l'autre l'amplitude de la contrainte.
+
+00:21:40.370 --> 00:21:43.030 line:1% position:58% size:80% align:center
+Voilà l'espace à deux dimensions
+dans lequel on se place.
+
+00:21:43.070 --> 00:21:47.550 line:1% position:58% size:80% align:center
+Comme on ne sait rien du matériau,
+
+00:21:47.590 --> 00:21:51.890 line:1% position:58% size:80% align:center
+on va le sonder à différentes échelles de
+temps et regarder comment il se comporte.
+
+00:21:51.930 --> 00:21:57.540 line:1% position:58% size:80% align:center
+Et l'on sait que les temps
+courts sont le royaume,
+
+00:21:57.680 --> 00:22:02.940 line:1% position:58% size:80% align:center
+en gros, des propriétés élastiques.
+
+00:22:03.320 --> 00:22:06.140 line:1% position:58% size:80% align:center
+C'est donc le royaume de l'élasticité.
+
+00:22:07.790 --> 00:22:12.990 line:1% position:58% size:80% align:center
+Et s'il y a une réponse instantanée,
+à un temps très court,
+
+00:22:13.210 --> 00:22:18.670 line:1% position:58% size:80% align:center
+dans notre système, on sait que quelque part
+dans le modèle rhéologique déjà construit
+
+00:22:18.710 --> 00:22:24.270 line:1% position:58% size:80% align:center
+dans notre tête, il y a
+forcément un ressort en série.
+
+00:22:24.720 --> 00:22:29.620 line:1% position:58% size:80% align:center
+C'est certain. S'il n'y a pas de réponse,
+c'est qu'il n'y a pas de ressort
+
+00:22:29.660 --> 00:22:33.940 line:1% position:58% size:80% align:center
+en série. Si c'est complexe,
+il peut y avoir un ressort en parallèle
+
+00:22:33.980 --> 00:22:38.355 line:1% position:58% size:80% align:center
+avec autre chose, mais s'il y a
+une réponse directe, instantanée,
+
+00:22:38.750 --> 00:22:40.630 line:1% position:58% size:80% align:center
+il y a forcément un ressort en série.
+
+00:22:40.670 --> 00:22:49.690 line:1% position:58% size:80% align:center
+Puis on passe à des temps plus longs,
+et si le matériau se déforme encore
+
+00:22:49.730 --> 00:22:53.510 line:1% position:58% size:80% align:center
+aux temps très longs, alors on
+est sûr qu'il y a forcément,
+
+00:22:53.550 --> 00:22:58.700 line:1% position:58% size:80% align:center
+puisque c'est le royaume de la viscosité,
+du comportement visqueux,
+
+00:22:59.620 --> 00:23:04.380 line:1% position:58% size:80% align:center
+s'il y a une réponse,
+un amortisseur quelque part,
+
+00:23:04.420 --> 00:23:07.500 line:1% position:58% size:80% align:center
+lui aussi en série,
+dans le modèle rhéologique.
+
+00:23:08.200 --> 00:23:12.510 line:1% position:58% size:80% align:center
+Mais s'il n'y a pas de réponse aux
+temps très longs, cela veut dire
+
+00:23:12.550 --> 00:23:16.310 line:1% position:58% size:80% align:center
+qu'il ne peut pas y avoir
+d'amortisseur seul en série.
+
+00:23:17.090 --> 00:23:20.910 line:1% position:58% size:80% align:center
+On essaie ainsi de déchiffrer
+cette rhéologie complexe,
+
+00:23:20.950 --> 00:23:25.990 line:1% position:58% size:80% align:center
+de trouver la frontière, qui serait juste là,
+entre ces deux comportements,
+
+00:23:26.030 --> 00:23:30.030 line:1% position:58% size:80% align:center
+et de trouver le temps
+caractéristique du système.
+
+00:23:30.980 --> 00:23:32.920 line:1% position:58% size:80% align:center
+Voilà pour cette partie.
+
+00:23:33.060 --> 00:23:36.700 line:1% position:58% size:80% align:center
+Passons maintenant à l'autre dimension.
+
+00:23:37.120 --> 00:23:42.420 line:1% position:58% size:80% align:center
+On sonde le système avec une
+amplitude croissante, et l'on essaie
+
+00:23:42.460 --> 00:23:48.820 line:1% position:58% size:80% align:center
+de voir s'il se comporte pareil ou non,
+si tout son comportement suit la contrainte.
+
+00:23:49.340 --> 00:23:55.450 line:1% position:58% size:80% align:center
+Et à un moment, peut-être,
+on trouvera un seuil au-delà
+
+00:23:55.490 --> 00:24:00.428 line:1% position:58% size:80% align:center
+duquel le matériau se comporte autrement.
+Il y aura plus d'irréversibilité,
+
+00:24:00.620 --> 00:24:04.140 line:1% position:58% size:80% align:center
+cela peut prendre bien des formes,
+mais il se comportera peut-être autrement.
+
+00:24:04.180 --> 00:24:11.270 line:1% position:58% size:80% align:center
+Et l'on sait que c'est le règne de
+la plasticité. Voilà donc un cadre
+
+00:24:11.310 --> 00:24:15.570 line:1% position:58% size:80% align:center
+pour comprendre comment on déchiffre le
+comportement mécanique d'un système complexe,
+
+00:24:15.610 --> 00:24:17.790 line:1% position:58% size:80% align:center
+quel qu'il soit.
+
+00:24:18.670 --> 00:24:22.590 line:1% position:58% size:80% align:center
+Et vous voyez, même dans le régime plastique,
+on sonde à différentes échelles de temps
+
+00:24:22.630 --> 00:24:24.255 line:1% position:58% size:80% align:center
+pour voir ce qu'il en est.
+
+00:24:24.620 --> 00:24:26.432 line:1% position:58% size:80% align:center
+Voilà, c'est à peu près tout.
+
+00:24:27.000 --> 00:24:32.360 line:1% position:58% size:80% align:center
+En deux mots, je veux vraiment
+insister sur l'importance de ceci :
+
+00:24:33.990 --> 00:24:36.402 line:1% position:58% size:80% align:center
+le temps caractéristique du système.
+
+00:24:36.850 --> 00:24:40.162 line:1% position:58% size:80% align:center
+Et pour revenir au tout début du cours,
+
+00:24:40.370 --> 00:24:46.830 line:1% position:58% size:80% align:center
+je vous demanderai d'essayer
+de penser un peu plus, disons,
+
+00:24:46.930 --> 00:24:50.630 line:1% position:58% size:80% align:center
+en contrainte et en déformation
+
+00:24:51.260 --> 00:24:56.760 line:1% position:58% size:80% align:center
+plutôt qu'en force et en longueur.
+Celles-ci peuvent être pertinentes aussi,
+
+00:24:57.040 --> 00:24:59.820 line:1% position:58% size:80% align:center
+mais essayez de garder en
+tête ces grandeurs réduites,
+
+00:24:59.860 --> 00:25:03.036 line:1% position:58% size:80% align:center
+car elles sont en général plus universelles.
+
+00:25:03.280 --> 00:25:06.967 line:1% position:58% size:80% align:center
+Voilà, c'est tout. Merci pour votre attention.
+
+00:25:07.980 --> 00:25:09.320 line:1% position:58% size:80% align:center
+– Merci, Nicolas.
+
+00:25:12.840 --> 00:25:16.620 line:1% position:58% size:80% align:center
+C'est maintenant le moment des questions.
+
+00:25:17.660 --> 00:25:23.380 line:1% position:58% size:80% align:center
+Je propose de commencer par
+les aspects plus théoriques,
+
+00:25:23.420 --> 00:25:26.640 line:1% position:58% size:80% align:center
+puis nous passerons aux aspects expérimentaux.
+
+00:25:27.040 --> 00:25:31.980 line:1% position:58% size:80% align:center
+Vous pouvez poser vos questions
+en levant la main directement,
+
+00:25:32.020 --> 00:25:34.840 line:1% position:58% size:80% align:center
+ou aussi dans la discussion écrite.
+
+00:25:45.710 --> 00:25:51.410 line:1% position:58% size:80% align:center
+– Je crois avoir vu des mains,
+la notification de personnes qui lèvent la main,
+
+00:25:51.510 --> 00:25:56.830 line:1% position:58% size:80% align:center
+mais... – C'était pour te féliciter.
+
+00:25:57.530 --> 00:25:59.630 line:1% position:58% size:80% align:center
+– Ah, d'accord. Merci à tous.
+
+00:26:00.590 --> 00:26:03.070 line:1% position:58% size:80% align:center
+– Tu veux peut-être que
+j'arrête l'enregistrement.
+
+00:26:03.110 --> 00:26:07.590 line:1% position:58% size:80% align:center
+Merci beaucoup, Nicolas, c'était très bien.
+Je peux arrêter l'enregistrement,
+
+00:26:07.630 --> 00:26:09.390 line:1% position:58% size:80% align:center
+pour que chacun se sente libre de...
+
+00:26:09.430 --> 00:26:10.330 line:1% position:58% size:80% align:center
+Ça te va ?
+
+00:26:10.370 --> 00:26:14.250 line:1% position:58% size:80% align:center
+D'accord. J'arrête donc l'enregistrement,
+pour que chacun se sente libre
+
+00:26:14.290 --> 00:26:15.665 line:1% position:58% size:80% align:center
+de s'exprimer.

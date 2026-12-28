@@ -1,0 +1,1128 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:04.180 line:1% position:58% size:80% align:center
+Thank you, Nicolas, for the introduction.
+
+00:00:04.220 --> 00:00:08.620 line:1% position:58% size:80% align:center
+So indeed, we're going to talk about
+mechanics, and I strongly believe
+
+00:00:08.660 --> 00:00:13.680 line:1% position:58% size:80% align:center
+that mechanics is not just a side
+effect of biology, be it for stem cells
+
+00:00:13.720 --> 00:00:17.760 line:1% position:58% size:80% align:center
+that can take different fates depending
+on the stiffness of the gel they sit on,
+
+00:00:17.800 --> 00:00:24.686 line:1% position:58% size:80% align:center
+or for every fold, elongation or closure
+in an embryo during morphogenesis.
+
+00:00:25.000 --> 00:00:27.380 line:1% position:58% size:80% align:center
+In the end, it's a material
+deforming under forces.
+
+00:00:27.420 --> 00:00:31.260 line:1% position:58% size:80% align:center
+So here we're going to touch
+on the subject of rheology,
+
+00:00:31.500 --> 00:00:37.780 line:1% position:58% size:80% align:center
+which can be seen as trying to decipher
+how a material deforms under forces,
+
+00:00:37.920 --> 00:00:39.480 line:1% position:58% size:80% align:center
+specifically complex materials.
+
+00:00:39.520 --> 00:00:46.640 line:1% position:58% size:80% align:center
+For me, the goal of this course is really to
+give you the basic concepts and vocabulary
+
+00:00:47.730 --> 00:00:53.130 line:1% position:58% size:80% align:center
+of rheology, so that when you work with physicists,
+the jargon is no longer in the way.
+
+00:00:53.170 --> 00:00:59.910 line:1% position:58% size:80% align:center
+It would be a shame for a collaboration to be hindered
+by just some technical jargon that is not shared.
+
+00:01:01.010 --> 00:01:05.870 line:1% position:58% size:80% align:center
+Well, the guiding question I will
+have for the talk, and we'll try
+
+00:01:05.910 --> 00:01:11.150 line:1% position:58% size:80% align:center
+to answer it at the end and see
+how we answer this question,
+
+00:01:11.950 --> 00:01:15.050 line:1% position:58% size:80% align:center
+is: is a tissue a solid or a liquid?
+
+00:01:15.740 --> 00:01:23.260 line:1% position:58% size:80% align:center
+I'll try to guide you into the framework a
+physicist can have to answer this kind of question.
+
+00:01:23.790 --> 00:01:28.390 line:1% position:58% size:80% align:center
+So first, I would like to really
+start with the basic concepts,
+
+00:01:28.610 --> 00:01:33.690 line:1% position:58% size:80% align:center
+and especially, just before,
+I told you about forces and deformation.
+
+00:01:34.230 --> 00:01:36.850 line:1% position:58% size:80% align:center
+Indeed, these two concepts
+are quite intuitive.
+
+00:01:36.890 --> 00:01:38.770 line:1% position:58% size:80% align:center
+Force is how strongly you pull on something.
+
+00:01:38.810 --> 00:01:47.210 line:1% position:58% size:80% align:center
+So picture yourself pulling with
+a force F on this material.
+
+00:01:47.530 --> 00:01:52.190 line:1% position:58% size:80% align:center
+Let's imagine you're pulling
+on a rubber band, okay?
+
+00:01:52.690 --> 00:01:54.230 line:1% position:58% size:80% align:center
+So then what happens?
+
+00:01:54.670 --> 00:01:56.045 line:1% position:58% size:80% align:center
+Let's do this in blue.
+
+00:01:56.090 --> 00:01:58.590 line:1% position:58% size:80% align:center
+What happens is that it will deform.
+
+00:01:59.890 --> 00:02:03.490 line:1% position:58% size:80% align:center
+We have a new length, like this,
+
+00:02:04.410 --> 00:02:09.670 line:1% position:58% size:80% align:center
+and we can quantify this and
+call this elongation ΔL.
+
+00:02:10.250 --> 00:02:16.992 line:1% position:58% size:80% align:center
+We can measure it. And this,
+sorry, is the initial length L.
+
+00:02:18.950 --> 00:02:27.690 line:1% position:58% size:80% align:center
+Now, imagine you're pulling on two elastic
+bands that are side by side, just like that.
+
+00:02:29.260 --> 00:02:36.700 line:1% position:58% size:80% align:center
+And you want to achieve the same
+deformation that you had before,
+
+00:02:37.830 --> 00:02:40.350 line:1% position:58% size:80% align:center
+so the same ΔL, like that.
+
+00:02:41.470 --> 00:02:47.920 line:1% position:58% size:80% align:center
+If you want to get this ΔL,
+starting from a length L,
+
+00:02:48.380 --> 00:02:52.060 line:1% position:58% size:80% align:center
+well, since there are two elastic
+bands that you're pulling on,
+
+00:02:52.100 --> 00:02:56.850 line:1% position:58% size:80% align:center
+you will obviously have to
+impose a force that is 2F.
+
+00:02:56.890 --> 00:02:58.550 line:1% position:58% size:80% align:center
+Two times the force.
+
+00:02:58.890 --> 00:03:08.090 line:1% position:58% size:80% align:center
+And this is because here, the surface,
+or the number of elastic bands if you wish,
+
+00:03:08.880 --> 00:03:13.900 line:1% position:58% size:80% align:center
+which we call S right there:
+the surface you're pulling on is 2S.
+
+00:03:14.320 --> 00:03:18.960 line:1% position:58% size:80% align:center
+So for two elastic bands,
+you need to pull twice as much.
+
+00:03:19.260 --> 00:03:22.300 line:1% position:58% size:80% align:center
+That's pretty intuitive, right?
+
+00:03:22.800 --> 00:03:27.220 line:1% position:58% size:80% align:center
+And if you have the same elastic
+band, but two times longer,
+
+00:03:27.500 --> 00:03:31.900 line:1% position:58% size:80% align:center
+so we start from a length 2L,
+
+00:03:32.160 --> 00:03:35.200 line:1% position:58% size:80% align:center
+and we pull on this, again with a force F.
+
+00:03:35.750 --> 00:03:42.620 line:1% position:58% size:80% align:center
+Well, what will happen is that
+we will have an elongation here
+
+00:03:42.660 --> 00:03:50.560 line:1% position:58% size:80% align:center
+that will be twice as big, because each
+of the elastic bands will elongate
+
+00:03:50.620 --> 00:03:56.200 line:1% position:58% size:80% align:center
+by ΔL. So here we have 2ΔL.
+
+00:03:56.840 --> 00:04:00.000 line:1% position:58% size:80% align:center
+So, basic considerations, right?
+
+00:04:00.400 --> 00:04:05.700 line:1% position:58% size:80% align:center
+But now, as physicists,
+what we really want are quantities
+
+00:04:06.630 --> 00:04:12.666 line:1% position:58% size:80% align:center
+that will be conserved throughout as many
+experiments and situations as possible.
+
+00:04:12.870 --> 00:04:20.530 line:1% position:58% size:80% align:center
+So that's why, instead of using the
+more intuitive quantity, the force,
+
+00:04:20.930 --> 00:04:30.430 line:1% position:58% size:80% align:center
+in mechanics we almost always work with
+a reduced quantity, which we call σ:
+
+00:04:30.750 --> 00:04:37.240 line:1% position:58% size:80% align:center
+the force divided by the surface.
+And this is the stress.
+
+00:04:37.620 --> 00:04:43.250 line:1% position:58% size:80% align:center
+And that's why, as physicists,
+we are bothering people with the stress
+
+00:04:43.290 --> 00:04:46.353 line:1% position:58% size:80% align:center
+and not the more intuitive concept of force.
+
+00:04:46.840 --> 00:04:52.900 line:1% position:58% size:80% align:center
+And this stress, as you can see, is very
+convenient, because whatever the surface
+
+00:04:52.940 --> 00:04:56.940 line:1% position:58% size:80% align:center
+of the sample, or the number
+of rubber bands if you wish,
+
+00:04:57.200 --> 00:05:02.040 line:1% position:58% size:80% align:center
+if you apply a given stress,
+you will end up with the same deformation,
+
+00:05:03.360 --> 00:05:10.418 line:1% position:58% size:80% align:center
+all else being equal. So it's a more universal
+quantity to describe the mechanics of objects.
+
+00:05:10.520 --> 00:05:18.471 line:1% position:58% size:80% align:center
+In the same manner for the length: with a rubber
+band twice as long, you deform twice as much.
+
+00:05:18.560 --> 00:05:26.200 line:1% position:58% size:80% align:center
+So we define the strain here,
+which is ΔL over L.
+
+00:05:27.840 --> 00:05:29.965 line:1% position:58% size:80% align:center
+And this is the strain.
+
+00:05:30.830 --> 00:05:36.710 line:1% position:58% size:80% align:center
+And we usually prefer this to just
+the elongation, measured as a length
+
+00:05:36.750 --> 00:05:40.350 line:1% position:58% size:80% align:center
+in microns for your sample,
+for instance, because again,
+
+00:05:40.390 --> 00:05:42.530 line:1% position:58% size:80% align:center
+this will describe the material itself
+
+00:05:42.570 --> 00:05:48.770 line:1% position:58% size:80% align:center
+and not just the particular situation
+with its geometrical features.
+
+00:05:49.070 --> 00:05:56.139 line:1% position:58% size:80% align:center
+These quantities are more universal, in the
+sense that they describe more experiments.
+
+00:05:56.500 --> 00:06:01.420 line:1% position:58% size:80% align:center
+So that was the starting point:
+I wanted to explain why we bother
+
+00:06:01.460 --> 00:06:06.000 line:1% position:58% size:80% align:center
+with stress and strain rather
+than forces and displacements.
+
+00:06:06.040 --> 00:06:12.400 line:1% position:58% size:80% align:center
+So now that this is clear, I hope,
+we will start looking at, let's say,
+
+00:06:12.520 --> 00:06:18.160 line:1% position:58% size:80% align:center
+the grammar of rheology, and see
+what we can build with simple stuff.
+
+00:06:19.180 --> 00:06:22.760 line:1% position:58% size:80% align:center
+So the two canonical behaviours
+
+00:06:22.800 --> 00:06:28.220 line:1% position:58% size:80% align:center
+that we can have are the elastic
+solid and the viscous liquid.
+
+00:06:29.840 --> 00:06:36.380 line:1% position:58% size:80% align:center
+The elastic solid is usually shown like this
+in rheological diagrams, with a spring.
+
+00:06:36.900 --> 00:06:41.270 line:1% position:58% size:80% align:center
+And the viscous liquid, here,
+like this, with a dashpot.
+
+00:06:41.310 --> 00:06:43.685 line:1% position:58% size:80% align:center
+It's like a piston, if you wish.
+
+00:06:43.920 --> 00:06:48.560 line:1% position:58% size:80% align:center
+And to help you understand
+their behaviour intuitively,
+
+00:06:49.140 --> 00:06:53.010 line:1% position:58% size:80% align:center
+we will do a little creep
+and recovery experiment.
+
+00:06:53.050 --> 00:06:59.390 line:1% position:58% size:80% align:center
+So we start with the loading,
+this stress σ over time.
+
+00:06:59.530 --> 00:07:03.715 line:1% position:58% size:80% align:center
+It is at zero, then it goes up to some value.
+
+00:07:03.950 --> 00:07:08.990 line:1% position:58% size:80% align:center
+And over time, we will have a
+constant (it's a bit wiggly,
+
+00:07:09.150 --> 00:07:15.270 line:1% position:58% size:80% align:center
+but imagine it's constant)
+value of σ, that we call σ₀ here,
+
+00:07:15.450 --> 00:07:18.700 line:1% position:58% size:80% align:center
+and then it goes back to zero after some time.
+
+00:07:19.330 --> 00:07:27.480 line:1% position:58% size:80% align:center
+This is what we call in mechanics a
+creep and then a recovery experiment.
+
+00:07:28.390 --> 00:07:34.010 line:1% position:58% size:80% align:center
+So the spring, the elastic material,
+has a very simple behaviour.
+
+00:07:34.620 --> 00:07:36.745 line:1% position:58% size:80% align:center
+At the beginning, nothing happens.
+
+00:07:36.860 --> 00:07:42.173 line:1% position:58% size:80% align:center
+So here we are looking at the deformation,
+the strain, over time for this experiment.
+
+00:07:42.350 --> 00:07:44.710 line:1% position:58% size:80% align:center
+It will then deform instantaneously.
+
+00:07:45.210 --> 00:07:46.710 line:1% position:58% size:80% align:center
+Very important.
+
+00:07:47.150 --> 00:07:57.210 line:1% position:58% size:80% align:center
+This is an instantaneous deformation.
+And then it will keep this deformation constant,
+
+00:07:57.510 --> 00:08:04.391 line:1% position:58% size:80% align:center
+and it will go back to zero,
+again instantaneously, at these two transitions.
+
+00:08:06.230 --> 00:08:08.610 line:1% position:58% size:80% align:center
+And here, how much does it deform?
+
+00:08:08.830 --> 00:08:12.450 line:1% position:58% size:80% align:center
+Well, it depends on the stiffness
+of this elastic material.
+
+00:08:12.490 --> 00:08:19.160 line:1% position:58% size:80% align:center
+Here, it's characterised by E,
+the Young's modulus.
+
+00:08:21.030 --> 00:08:26.010 line:1% position:58% size:80% align:center
+And this Young's modulus will tell you how
+much the elastic material will deform.
+
+00:08:26.050 --> 00:08:32.170 line:1% position:58% size:80% align:center
+And here, this value of strain
+is σ₀ over the Young's modulus.
+
+00:08:32.730 --> 00:08:36.612 line:1% position:58% size:80% align:center
+The higher the stress,
+the more it will deform.
+
+00:08:36.670 --> 00:08:42.350 line:1% position:58% size:80% align:center
+The higher the Young's modulus, the less it
+will deform: the more rigid it is, if you wish.
+
+00:08:42.390 --> 00:08:45.330 line:1% position:58% size:80% align:center
+And what's also important to have in mind
+
+00:08:45.370 --> 00:08:50.340 line:1% position:58% size:80% align:center
+for this elastic material is that
+here there is a full recovery.
+
+00:08:50.880 --> 00:08:57.992 line:1% position:58% size:80% align:center
+It will release all the energy that you gave
+it when you release the stress you applied.
+
+00:08:59.560 --> 00:09:02.260 line:1% position:58% size:80% align:center
+So now, let's look at the viscous liquid.
+
+00:09:02.760 --> 00:09:10.842 line:1% position:58% size:80% align:center
+The viscous liquid, in your daily life,
+is just the typical liquid, be it water, honey
+
+00:09:10.900 --> 00:09:15.300 line:1% position:58% size:80% align:center
+if you want a more viscous
+example, or any oil you use.
+
+00:09:15.660 --> 00:09:21.914 line:1% position:58% size:80% align:center
+And we're going to do the same creep
+and recovery experiment together.
+
+00:09:23.080 --> 00:09:28.560 line:1% position:58% size:80% align:center
+And for the viscous liquid, things in
+terms of strain are quite different.
+
+00:09:28.980 --> 00:09:35.140 line:1% position:58% size:80% align:center
+First, when the stress is applied,
+there is no instantaneous strain.
+
+00:09:35.360 --> 00:09:38.640 line:1% position:58% size:80% align:center
+There is no instantaneous deformation.
+That's very important to see.
+
+00:09:38.680 --> 00:09:41.480 line:1% position:58% size:80% align:center
+That's why it's very different
+from the elastic material.
+
+00:09:41.520 --> 00:09:45.420 line:1% position:58% size:80% align:center
+But then it flows gradually,
+in a linear fashion.
+
+00:09:46.200 --> 00:09:50.900 line:1% position:58% size:80% align:center
+And at the end, again,
+no change in the strain.
+
+00:09:51.060 --> 00:09:52.740 line:1% position:58% size:80% align:center
+It will keep its deformation.
+
+00:09:52.780 --> 00:10:00.360 line:1% position:58% size:80% align:center
+So here, what we have is
+basically that it stays deformed.
+
+00:10:03.310 --> 00:10:08.134 line:1% position:58% size:80% align:center
+We end up with a permanent,
+irreversible deformation.
+
+00:10:08.310 --> 00:10:13.980 line:1% position:58% size:80% align:center
+And this viscous liquid is
+characterised by, sorry,
+
+00:10:14.340 --> 00:10:20.680 line:1% position:58% size:80% align:center
+its viscosity η. It can also be called μ.
+
+00:10:21.520 --> 00:10:26.640 line:1% position:58% size:80% align:center
+And this viscosity will tell you how fast,
+how easily the liquid will flow.
+
+00:10:26.680 --> 00:10:33.540 line:1% position:58% size:80% align:center
+And especially if we look at the slope
+right there, this slope will be equal to
+
+00:10:34.330 --> 00:10:45.010 line:1% position:58% size:80% align:center
+σ₀ (the higher the stress, the faster
+the flow) divided by η, the viscosity.
+
+00:10:45.410 --> 00:10:50.790 line:1% position:58% size:80% align:center
+So you see, just like for the elastic solid,
+we have the same kind of relationship,
+
+00:10:51.170 --> 00:10:56.170 line:1% position:58% size:80% align:center
+just now with the slope, so how
+fast the viscous liquid will flow.
+
+00:10:57.990 --> 00:11:03.630 line:1% position:58% size:80% align:center
+So with this, honestly, you have
+the two canonical bricks you need
+
+00:11:03.670 --> 00:11:08.232 line:1% position:58% size:80% align:center
+to build almost every rheological behaviour.
+
+00:11:09.360 --> 00:11:12.423 line:1% position:58% size:80% align:center
+Now let's move on to some
+more complicated stuff.
+
+00:11:12.540 --> 00:11:17.200 line:1% position:58% size:80% align:center
+And now we can start describing
+some biological samples.
+
+00:11:18.560 --> 00:11:23.069 line:1% position:58% size:80% align:center
+And it starts with something
+quite simple: the Maxwell model.
+
+00:11:23.300 --> 00:11:27.070 line:1% position:58% size:80% align:center
+The Maxwell model is a model to
+describe a viscoelastic fluid.
+
+00:11:27.110 --> 00:11:33.750 line:1% position:58% size:80% align:center
+And what we do is that we put in
+series a spring and a dashpot.
+
+00:11:34.900 --> 00:11:37.880 line:1% position:58% size:80% align:center
+And so these two are in series.
+
+00:11:38.160 --> 00:11:48.840 line:1% position:58% size:80% align:center
+So just like the rubber bands before,
+since they are in series, their strains will add up.
+
+00:11:51.180 --> 00:11:55.160 line:1% position:58% size:80% align:center
+So what we can write is
+basically that the final strain
+
+00:11:55.200 --> 00:12:01.260 line:1% position:58% size:80% align:center
+of the Maxwell fluid will be
+the strain of the spring,
+
+00:12:02.040 --> 00:12:05.640 line:1% position:58% size:80% align:center
+plus the strain of the dashpot.
+
+00:12:06.640 --> 00:12:12.900 line:1% position:58% size:80% align:center
+And with this, honestly, I could stop
+right there, because you yourselves
+
+00:12:13.100 --> 00:12:17.960 line:1% position:58% size:80% align:center
+can build the creep and recovery
+response of the Maxwell fluid.
+
+00:12:18.140 --> 00:12:19.990 line:1% position:58% size:80% align:center
+We are going to do it together.
+
+00:12:20.030 --> 00:12:25.150 line:1% position:58% size:80% align:center
+But here you see, since it's just
+the addition of the two strains,
+
+00:12:25.510 --> 00:12:28.530 line:1% position:58% size:80% align:center
+we have this creep and recovery experiment.
+
+00:12:28.570 --> 00:12:33.230 line:1% position:58% size:80% align:center
+Let's start with the response
+of the elastic solid.
+
+00:12:33.890 --> 00:12:36.430 line:1% position:58% size:80% align:center
+It's like this, as we saw before.
+
+00:12:36.470 --> 00:12:37.845 line:1% position:58% size:80% align:center
+So this is the spring.
+
+00:12:41.530 --> 00:12:47.890 line:1% position:58% size:80% align:center
+And then we have the response of the
+dashpot part, so the viscous liquid.
+
+00:12:48.050 --> 00:12:52.030 line:1% position:58% size:80% align:center
+And the viscous liquid,
+as we saw, goes like this,
+
+00:12:52.250 --> 00:12:54.150 line:1% position:58% size:80% align:center
+and then it stays permanent.
+
+00:12:54.190 --> 00:12:58.820 line:1% position:58% size:80% align:center
+So this is the response of the dashpot.
+
+00:12:59.820 --> 00:13:05.360 line:1% position:58% size:80% align:center
+And so now, we just add the two. Very easy.
+
+00:13:06.730 --> 00:13:11.990 line:1% position:58% size:80% align:center
+The response will first be an
+instantaneous increase of the strain.
+
+00:13:13.230 --> 00:13:19.190 line:1% position:58% size:80% align:center
+And then over time, there is a flow that
+will go on, increasing linearly with time.
+
+00:13:19.810 --> 00:13:25.290 line:1% position:58% size:80% align:center
+And at the end, there is a release of the
+strain because of the spring element,
+
+00:13:25.330 --> 00:13:29.370 line:1% position:58% size:80% align:center
+and then it goes to this value of strain.
+
+00:13:30.680 --> 00:13:40.190 line:1% position:58% size:80% align:center
+And so here, this instantaneous increase
+of strain at the beginning of the loading,
+
+00:13:40.230 --> 00:13:48.830 line:1% position:58% size:80% align:center
+of the creep experiment, is the same as the release,
+this part, which is equal to σ₀ over E.
+
+00:13:50.620 --> 00:13:55.183 line:1% position:58% size:80% align:center
+So really, with the Maxwell model,
+you just sum the strains.
+
+00:13:56.900 --> 00:13:59.900 line:1% position:58% size:80% align:center
+So very, very simple in the end, you see.
+
+00:14:00.050 --> 00:14:05.790 line:1% position:58% size:80% align:center
+And now we are going to start analysing
+this kind of complex behaviour, and try
+
+00:14:05.830 --> 00:14:08.590 line:1% position:58% size:80% align:center
+to reduce it to some even simpler ones.
+
+00:14:08.630 --> 00:14:13.567 line:1% position:58% size:80% align:center
+We really like to always go back to
+the simplest cases we can imagine.
+
+00:14:13.980 --> 00:14:16.960 line:1% position:58% size:80% align:center
+And for that, I will introduce
+probably the most important thing
+
+00:14:17.000 --> 00:14:22.320 line:1% position:58% size:80% align:center
+in this whole course: a characteristic time
+
+00:14:22.360 --> 00:14:28.180 line:1% position:58% size:80% align:center
+of the material. And here,
+the characteristic time of the material,
+
+00:14:28.220 --> 00:14:33.230 line:1% position:58% size:80% align:center
+that I call τ, is η, the viscosity, over E.
+
+00:14:33.390 --> 00:14:39.223 line:1% position:58% size:80% align:center
+So η, the viscosity of the dashpot, and E,
+the Young's modulus of the elastic element.
+
+00:14:39.530 --> 00:14:49.910 line:1% position:58% size:80% align:center
+And this characteristic time, which in this
+precise case should be called the relaxation time,
+
+00:14:51.480 --> 00:14:56.780 line:1% position:58% size:80% align:center
+will actually govern the whole
+behaviour of our material.
+
+00:14:57.640 --> 00:14:59.380 line:1% position:58% size:80% align:center
+Let's see with a thought experiment.
+
+00:14:59.420 --> 00:15:02.200 line:1% position:58% size:80% align:center
+Again, let's play with the
+creep and recovery function.
+
+00:15:02.240 --> 00:15:06.860 line:1% position:58% size:80% align:center
+Let's imagine that we now have a
+creep that is super short in time.
+
+00:15:07.360 --> 00:15:10.970 line:1% position:58% size:80% align:center
+I draw it like this, in pink.
+
+00:15:12.470 --> 00:15:16.530 line:1% position:58% size:80% align:center
+We have a creep that is super short in
+time. So what would the response be?
+
+00:15:16.570 --> 00:15:18.450 line:1% position:58% size:80% align:center
+Very easy, do it with me.
+
+00:15:18.490 --> 00:15:22.690 line:1% position:58% size:80% align:center
+At first nothing, then an
+instantaneous elastic deformation.
+
+00:15:23.210 --> 00:15:27.085 line:1% position:58% size:80% align:center
+Then there will be a very short
+time during which it will flow
+
+00:15:27.200 --> 00:15:33.080 line:1% position:58% size:80% align:center
+because of the dashpot, and then come
+back to some value close to zero.
+
+00:15:33.600 --> 00:15:42.240 line:1% position:58% size:80% align:center
+And you see that this is essentially
+the behaviour of an elastic solid.
+
+00:15:42.480 --> 00:15:48.700 line:1% position:58% size:80% align:center
+And so when the typical time of the
+experiment is much smaller than the
+
+00:15:48.740 --> 00:15:55.660 line:1% position:58% size:80% align:center
+characteristic time of your system,
+then the Maxwell fluid will
+
+00:15:56.850 --> 00:16:00.910 line:1% position:58% size:80% align:center
+behave like a solid.
+
+00:16:03.140 --> 00:16:07.240 line:1% position:58% size:80% align:center
+Conversely, we can do the other experiment:
+
+00:16:07.280 --> 00:16:11.840 line:1% position:58% size:80% align:center
+a creep experiment that goes on forever.
+
+00:16:12.920 --> 00:16:23.620 line:1% position:58% size:80% align:center
+We start again with the instantaneous loading
+of the elastic part, and then we go on
+
+00:16:23.660 --> 00:16:25.440 line:1% position:58% size:80% align:center
+and go on and go on forever.
+
+00:16:25.480 --> 00:16:30.600 line:1% position:58% size:80% align:center
+And then at the end, there is
+a small drop in the strain,
+
+00:16:30.840 --> 00:16:33.120 line:1% position:58% size:80% align:center
+just like we had at the beginning.
+
+00:16:33.660 --> 00:16:37.740 line:1% position:58% size:80% align:center
+But you see that essentially,
+if you go on for a very, very long time
+
+00:16:37.780 --> 00:16:43.880 line:1% position:58% size:80% align:center
+loading your Maxwell fluid
+with this creep function,
+
+00:16:44.200 --> 00:16:50.370 line:1% position:58% size:80% align:center
+well, the whole deformation that
+you get from the spring element
+
+00:16:50.670 --> 00:16:55.290 line:1% position:58% size:80% align:center
+will be ridiculously small
+compared to the deformation
+
+00:16:55.330 --> 00:16:59.150 line:1% position:58% size:80% align:center
+that you had right there
+from the fluid element.
+
+00:16:59.410 --> 00:17:05.270 line:1% position:58% size:80% align:center
+So this material, in the end,
+essentially behaves like a liquid.
+
+00:17:05.630 --> 00:17:10.470 line:1% position:58% size:80% align:center
+So when the time scale of your experiment
+is much bigger than the characteristic
+
+00:17:10.510 --> 00:17:20.690 line:1% position:58% size:80% align:center
+time of your system, this relaxation
+time, then it flows like a liquid.
+
+00:17:21.270 --> 00:17:27.050 line:1% position:58% size:80% align:center
+So that's really how we use
+characteristic times in rheology,
+
+00:17:27.090 --> 00:17:32.230 line:1% position:58% size:80% align:center
+to try to get from a complex behaviour
+to a simpler, canonical one,
+
+00:17:32.270 --> 00:17:36.582 line:1% position:58% size:80% align:center
+with which we can work very well,
+for modelling and so on.
+
+00:17:41.570 --> 00:17:46.570 line:1% position:58% size:80% align:center
+Another way to build a viscoelastic
+element is the Kelvin-Voigt construction.
+
+00:17:46.610 --> 00:17:47.730 line:1% position:58% size:80% align:center
+Now they are in parallel.
+
+00:17:47.770 --> 00:17:51.390 line:1% position:58% size:80% align:center
+We do not have time to treat it in detail,
+but now you actually know everything,
+
+00:17:51.430 --> 00:17:53.743 line:1% position:58% size:80% align:center
+so you can do it yourselves.
+
+00:17:53.830 --> 00:17:57.710 line:1% position:58% size:80% align:center
+We saw at the beginning how it works with
+the two elastic bands in parallel, right?
+
+00:17:57.750 --> 00:18:04.510 line:1% position:58% size:80% align:center
+But if you want, we can come back to
+it afterwards and go into more detail.
+
+00:18:05.030 --> 00:18:09.460 line:1% position:58% size:80% align:center
+But Kelvin-Voigt is another way of
+building a viscoelastic material
+
+00:18:09.500 --> 00:18:12.438 line:1% position:58% size:80% align:center
+that will have different
+properties, of course.
+
+00:18:14.090 --> 00:18:18.550 line:1% position:58% size:80% align:center
+Last, I don't have much
+time left, but I wanted
+
+00:18:18.590 --> 00:18:22.950 line:1% position:58% size:80% align:center
+to touch on plasticity, mechanical plasticity.
+
+00:18:23.110 --> 00:18:28.530 line:1% position:58% size:80% align:center
+I know plasticity in biology is a
+concept that is very different, but
+
+00:18:28.570 --> 00:18:34.820 line:1% position:58% size:80% align:center
+in mechanics, plasticity refers
+to a rheological behaviour
+
+00:18:34.860 --> 00:18:38.540 line:1% position:58% size:80% align:center
+that is really neither
+elasticity nor viscosity.
+
+00:18:39.000 --> 00:18:43.440 line:1% position:58% size:80% align:center
+And what you need to know,
+the most important word
+
+00:18:43.480 --> 00:18:47.480 line:1% position:58% size:80% align:center
+for plasticity, is that it is
+characterised by a threshold.
+
+00:18:48.120 --> 00:18:51.682 line:1% position:58% size:80% align:center
+Plasticity means that you will
+have a change in behaviour
+
+00:18:53.900 --> 00:18:58.720 line:1% position:58% size:80% align:center
+after a certain value of loading,
+a certain value of applied stress.
+
+00:18:59.000 --> 00:19:06.300 line:1% position:58% size:80% align:center
+And this critical value is called the
+yield stress. We call it σy here.
+
+00:19:07.000 --> 00:19:10.020 line:1% position:58% size:80% align:center
+And let's imagine a simple one.
+
+00:19:10.140 --> 00:19:14.640 line:1% position:58% size:80% align:center
+I do it quickly, but now you master
+this creep and recovery experiment,
+
+00:19:14.680 --> 00:19:17.920 line:1% position:58% size:80% align:center
+so I can go fast. Let's say that
+we have an elastic material
+
+00:19:17.960 --> 00:19:21.898 line:1% position:58% size:80% align:center
+that is plastic after a
+certain threshold of stress.
+
+00:19:22.300 --> 00:19:26.620 line:1% position:58% size:80% align:center
+Well, below the threshold here,
+you see we have σ₀ that is below σy,
+
+00:19:26.660 --> 00:19:30.800 line:1% position:58% size:80% align:center
+the yield stress. It's an elastic material,
+
+00:19:30.840 --> 00:19:33.920 line:1% position:58% size:80% align:center
+so it will behave like that.
+
+00:19:34.120 --> 00:19:38.820 line:1% position:58% size:80% align:center
+No problem with this, and we will
+have σ₀ over E for this value.
+
+00:19:39.580 --> 00:19:44.620 line:1% position:58% size:80% align:center
+But now, if we are above the
+yield stress, if it's, let's say,
+
+00:19:44.900 --> 00:19:50.000 line:1% position:58% size:80% align:center
+an elastoplastic material,
+then we can have an increase.
+
+00:19:50.260 --> 00:19:52.660 line:1% position:58% size:80% align:center
+Oops, sorry, it's a bit too much.
+
+00:19:53.790 --> 00:19:57.550 line:1% position:58% size:80% align:center
+We have a big increase in strain, right?
+
+00:19:59.020 --> 00:20:03.360 line:1% position:58% size:80% align:center
+So just like an elastic material,
+but it will not recover completely.
+
+00:20:03.400 --> 00:20:06.340 line:1% position:58% size:80% align:center
+And this part will be, in fact,
+
+00:20:08.020 --> 00:20:10.920 line:1% position:58% size:80% align:center
+let's say, a permanent deformation.
+
+00:20:11.300 --> 00:20:15.780 line:1% position:58% size:80% align:center
+We can call it like this:
+permanent deformation.
+
+00:20:17.350 --> 00:20:23.130 line:1% position:58% size:80% align:center
+That is how much the
+plasticity kicked in, in terms
+
+00:20:23.170 --> 00:20:26.170 line:1% position:58% size:80% align:center
+of the deformation of the material.
+
+00:20:26.650 --> 00:20:29.630 line:1% position:58% size:80% align:center
+So really, it was a quick touch on plasticity.
+
+00:20:29.970 --> 00:20:36.010 line:1% position:58% size:80% align:center
+There are many subtleties around this notion,
+but just to give you the core concept,
+
+00:20:36.210 --> 00:20:40.230 line:1% position:58% size:80% align:center
+it's defined by a threshold and
+some permanent deformation,
+
+00:20:40.450 --> 00:20:43.575 line:1% position:58% size:80% align:center
+some irreversibility attached to it.
+
+00:20:45.080 --> 00:20:48.955 line:1% position:58% size:80% align:center
+Well, so basically I'm at the
+end of the course at this point.
+
+00:20:49.440 --> 00:20:52.600 line:1% position:58% size:80% align:center
+I gave you all the key concepts that you need.
+
+00:20:52.640 --> 00:20:58.060 line:1% position:58% size:80% align:center
+But to finish, if I still
+have two minutes, I want
+
+00:20:58.100 --> 00:21:02.220 line:1% position:58% size:80% align:center
+to guide you through the mindset
+
+00:21:02.260 --> 00:21:07.910 line:1% position:58% size:80% align:center
+of a physicist who is,
+experimentally, in front
+
+00:21:07.950 --> 00:21:11.763 line:1% position:58% size:80% align:center
+of a complex material and needs
+to know what its rheology is.
+
+00:21:12.060 --> 00:21:16.820 line:1% position:58% size:80% align:center
+You know nothing about it beforehand,
+but you want to understand it better.
+
+00:21:17.340 --> 00:21:21.380 line:1% position:58% size:80% align:center
+So basically you will do measurements
+of its rheological properties,
+
+00:21:21.420 --> 00:21:27.040 line:1% position:58% size:80% align:center
+its mechanical properties,
+but directly in your head, as a physicist,
+
+00:21:27.260 --> 00:21:29.800 line:1% position:58% size:80% align:center
+you will have two things in your mind.
+
+00:21:29.840 --> 00:21:32.430 line:1% position:58% size:80% align:center
+You will live in this 2D space:
+
+00:21:32.470 --> 00:21:35.690 line:1% position:58% size:80% align:center
+the time scale of observation on one hand,
+I told you it's very important
+
+00:21:35.730 --> 00:21:40.330 line:1% position:58% size:80% align:center
+with all these characteristic times,
+and the stress amplitude on the other hand.
+
+00:21:40.370 --> 00:21:43.030 line:1% position:58% size:80% align:center
+So this will be the 2D space we live in.
+
+00:21:43.070 --> 00:21:47.550 line:1% position:58% size:80% align:center
+And what happens is that since we
+know nothing about the material,
+
+00:21:47.590 --> 00:21:51.890 line:1% position:58% size:80% align:center
+we will try to probe it at different
+time scales and see how it behaves.
+
+00:21:51.930 --> 00:21:57.540 line:1% position:58% size:80% align:center
+And we know that the short
+time scales are the kingdom
+
+00:21:57.680 --> 00:22:02.940 line:1% position:58% size:80% align:center
+of, basically, the elastic properties, right?
+
+00:22:03.320 --> 00:22:06.140 line:1% position:58% size:80% align:center
+So this is the kingdom of elasticity.
+
+00:22:07.790 --> 00:22:12.990 line:1% position:58% size:80% align:center
+And if there is an instantaneous
+response at a very short time scale
+
+00:22:13.210 --> 00:22:18.670 line:1% position:58% size:80% align:center
+in our system, we know that somewhere in the
+rheological model that we have already built
+
+00:22:18.710 --> 00:22:24.270 line:1% position:58% size:80% align:center
+in our head, there must
+be some spring in series.
+
+00:22:24.720 --> 00:22:29.620 line:1% position:58% size:80% align:center
+That's for sure. If there is no response,
+it means that there is no spring
+
+00:22:29.660 --> 00:22:33.940 line:1% position:58% size:80% align:center
+in series. If it's complex,
+there can be a spring in parallel
+
+00:22:33.980 --> 00:22:38.355 line:1% position:58% size:80% align:center
+with something else, but if there is
+a direct, instantaneous response,
+
+00:22:38.750 --> 00:22:40.630 line:1% position:58% size:80% align:center
+there must be a spring in series.
+
+00:22:40.670 --> 00:22:49.690 line:1% position:58% size:80% align:center
+And then we move on to longer time scales,
+and if the material still deforms
+
+00:22:49.730 --> 00:22:53.510 line:1% position:58% size:80% align:center
+over very long times, then we
+know for sure that there must be,
+
+00:22:53.550 --> 00:22:58.700 line:1% position:58% size:80% align:center
+since this is the viscous
+kingdom, viscous behaviour,
+
+00:22:59.620 --> 00:23:04.380 line:1% position:58% size:80% align:center
+we know that if there is a response,
+there must be a dashpot somewhere,
+
+00:23:04.420 --> 00:23:07.500 line:1% position:58% size:80% align:center
+also in series, in the rheological model.
+
+00:23:08.200 --> 00:23:12.510 line:1% position:58% size:80% align:center
+But if there is no response at a
+very long time scale, then it means
+
+00:23:12.550 --> 00:23:16.310 line:1% position:58% size:80% align:center
+that there can't be a dashpot
+alone in series at the end.
+
+00:23:17.090 --> 00:23:20.910 line:1% position:58% size:80% align:center
+And so with this, we try to decipher
+the complex rheology and try
+
+00:23:20.950 --> 00:23:25.990 line:1% position:58% size:80% align:center
+to find the frontier, which would be right
+there, between these two behaviours,
+
+00:23:26.030 --> 00:23:30.030 line:1% position:58% size:80% align:center
+and find the characteristic
+time of the system.
+
+00:23:30.980 --> 00:23:32.920 line:1% position:58% size:80% align:center
+So with this, we are good.
+
+00:23:33.060 --> 00:23:36.700 line:1% position:58% size:80% align:center
+And now we go to the other dimension, right?
+
+00:23:37.120 --> 00:23:42.420 line:1% position:58% size:80% align:center
+We probe the system with
+increasing amplitude, and we try
+
+00:23:42.460 --> 00:23:48.820 line:1% position:58% size:80% align:center
+to see if it behaves the same or not,
+if the whole behaviour scales with the stress.
+
+00:23:49.340 --> 00:23:55.450 line:1% position:58% size:80% align:center
+And at some point, maybe, maybe not,
+we will find some threshold above
+
+00:23:55.490 --> 00:24:00.428 line:1% position:58% size:80% align:center
+which the material will behave differently.
+There will be more irreversibility,
+
+00:24:00.620 --> 00:24:04.140 line:1% position:58% size:80% align:center
+it can be many things, but maybe the
+material will behave differently.
+
+00:24:04.180 --> 00:24:11.270 line:1% position:58% size:80% align:center
+And we know that this is the reign of
+plasticity. And that's a framework
+
+00:24:11.310 --> 00:24:15.570 line:1% position:58% size:80% align:center
+for how we try to decipher the mechanical
+behaviour of a complex system,
+
+00:24:15.610 --> 00:24:17.790 line:1% position:58% size:80% align:center
+whatever it is.
+
+00:24:18.670 --> 00:24:22.590 line:1% position:58% size:80% align:center
+And so you see, even in the plastic regime,
+we probe at different time scales
+
+00:24:22.630 --> 00:24:24.255 line:1% position:58% size:80% align:center
+and try to see how it is.
+
+00:24:24.620 --> 00:24:26.432 line:1% position:58% size:80% align:center
+So that's about it.
+
+00:24:27.000 --> 00:24:32.360 line:1% position:58% size:80% align:center
+In two words, I want to really
+emphasise the importance of this:
+
+00:24:33.990 --> 00:24:36.402 line:1% position:58% size:80% align:center
+the characteristic time of the system.
+
+00:24:36.850 --> 00:24:40.162 line:1% position:58% size:80% align:center
+And to come back to the very
+beginning of the course,
+
+00:24:40.370 --> 00:24:46.830 line:1% position:58% size:80% align:center
+I will ask you to try to think
+a bit more, I would say,
+
+00:24:46.930 --> 00:24:50.630 line:1% position:58% size:80% align:center
+in terms of stress and strain
+
+00:24:51.260 --> 00:24:56.760 line:1% position:58% size:80% align:center
+rather than in terms of force and length.
+Those can be relevant as well,
+
+00:24:57.040 --> 00:24:59.820 line:1% position:58% size:80% align:center
+but just try to have these
+reduced quantities in mind,
+
+00:24:59.860 --> 00:25:03.036 line:1% position:58% size:80% align:center
+because usually they are more universal.
+
+00:25:03.280 --> 00:25:06.967 line:1% position:58% size:80% align:center
+So yeah, that's about it,
+and thank you for your attention.
+
+00:25:07.980 --> 00:25:09.320 line:1% position:58% size:80% align:center
+– Thank you, Nicolas.
+
+00:25:12.840 --> 00:25:16.620 line:1% position:58% size:80% align:center
+So now it's time for questions.
+
+00:25:17.660 --> 00:25:23.380 line:1% position:58% size:80% align:center
+I propose that we start with
+more theoretical aspects and
+
+00:25:23.420 --> 00:25:26.640 line:1% position:58% size:80% align:center
+then we will move to experimental aspects.
+
+00:25:27.040 --> 00:25:31.980 line:1% position:58% size:80% align:center
+So you can ask questions by
+raising your hand directly
+
+00:25:32.020 --> 00:25:34.840 line:1% position:58% size:80% align:center
+or you can also ask questions in the chat.
+
+00:25:45.710 --> 00:25:51.410 line:1% position:58% size:80% align:center
+– I think I saw some hands,
+the pop-up of people raising their hands,
+
+00:25:51.510 --> 00:25:56.830 line:1% position:58% size:80% align:center
+but... – It was to congratulate you.
+
+00:25:57.530 --> 00:25:59.630 line:1% position:58% size:80% align:center
+– Ah, okay. Thank you, people.
+
+00:26:00.590 --> 00:26:03.070 line:1% position:58% size:80% align:center
+– Perhaps you want me to stop the recording.
+
+00:26:03.110 --> 00:26:07.590 line:1% position:58% size:80% align:center
+Thanks so much, Nicolas, it was so great.
+Perhaps I can stop the recording,
+
+00:26:07.630 --> 00:26:09.390 line:1% position:58% size:80% align:center
+so that people can feel free to...
+
+00:26:09.430 --> 00:26:10.330 line:1% position:58% size:80% align:center
+Is that okay for you?
+
+00:26:10.370 --> 00:26:14.250 line:1% position:58% size:80% align:center
+Okay. So I will stop the recording
+so that people can feel free
+
+00:26:14.290 --> 00:26:15.665 line:1% position:58% size:80% align:center
+to express themselves.

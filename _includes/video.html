@@ -3,10 +3,16 @@
   JavaScript). Fichiers : assets/video/<name>.mp4 et <name>.webp (affiche).
 
   Paramètres : name, w, h, label (description pour les lecteurs d'écran),
-               sound=true pour un cours : son actif, pas de lecture en boucle.
+               sound=true pour un cours : son actif, pas de lecture en boucle,
+               subs="en,fr" si <name>.en.vtt et <name>.fr.vtt existent : le
+               lecteur propose alors les sous-titres, désactivés au départ.
 {%- endcomment -%}
 {%- capture src %}{{ '/assets/video/' | relative_url }}{{ include.name }}{% endcapture -%}
 <video controls{% unless include.sound %} muted loop{% endunless %} playsinline preload="none" width="{{ include.w }}" height="{{ include.h }}"
        poster="{{ src }}.webp" aria-label="{{ include.label | escape }}">
   <source src="{{ src }}.mp4" type="video/mp4">
+  {%- assign subs = include.subs | split: "," -%}
+  {%- for l in subs %}
+  <track kind="subtitles" src="{{ src }}.{{ l }}.vtt" srclang="{{ l }}" label="{% if l == 'fr' %}Français{% else %}English{% endif %}">
+  {%- endfor %}
 </video>
