@@ -61,10 +61,11 @@ description: >-
   <h2 class="section-title">Actualités</h2>
   <ul class="news-list">
     {%- assign news = site.data.news | sort: "date" | reverse -%}
+    {%- assign site_link = '/' | relative_url | prepend: '](' -%}
     {%- for item in news limit: 4 %}
     <li class="news-item">
       <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: "%m/%Y" }}</time>
-      <span>{{ item.text[page.lang] | markdownify | remove: '<p>' | remove: '</p>' }}{% if item.url %} <a href="{{ item.url }}" rel="noopener noreferrer" target="_blank">↗</a>{% endif %}</span>
+      <span>{{ item.text[page.lang] | replace: '](/', site_link | markdownify | remove: '<p>' | remove: '</p>' }}{% if item.url %} <a href="{{ item.url }}" rel="noopener noreferrer" target="_blank">↗</a>{% endif %}</span>
     </li>
     {%- endfor %}
   </ul>

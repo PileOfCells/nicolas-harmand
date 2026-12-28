@@ -5,9 +5,9 @@ _site/
 vendor/
 .bundle/
 
-# PDF : ne versionner que le CV publié
+# PDF : ne versionner que ceux que le site publie
 *.pdf
-!assets/docs/cv.pdf
+!assets/docs/*.pdf
 
 # Fichiers de travail locaux
 private/

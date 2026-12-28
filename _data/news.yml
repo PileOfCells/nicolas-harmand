@@ -1,5 +1,7 @@
 # Les quatre entrées les plus récentes s'affichent sur la page d'accueil.
 # Fichier vide : la section disparaît.
+# Lien vers un fichier du site : chemin commençant par /, par exemple
+# [diapositives](/assets/docs/fichier.pdf).
 - date: 2026-11-30
   text:
     en: "Preprint on bioRxiv: an open-source design for ferrofluid droplet rheology, applied to the zebrafish embryo."
@@ -8,8 +10,8 @@
 
 - date: 2026-11-06
   text:
-    en: "Online lecture *Rheology of cells and tissues* for the AQV research network: [video](https://drive.google.com/file/d/1jpHqy4s4z4XawJF95G_b_JL_QcpAPzl8/view) and [slides](https://drive.google.com/file/d/102zSBryY3kZPUatQ12kQhByL7cKD3kGi/view)."
-    fr: "Cours en ligne *Rheology of cells and tissues* pour le GDR AQV : [vidéo](https://drive.google.com/file/d/1jpHqy4s4z4XawJF95G_b_JL_QcpAPzl8/view) et [diapositives](https://drive.google.com/file/d/102zSBryY3kZPUatQ12kQhByL7cKD3kGi/view)."
+    en: "Online lecture *Rheology of cells and tissues* for the AQV research network: [video](https://drive.google.com/file/d/1jpHqy4s4z4XawJF95G_b_JL_QcpAPzl8/view) and [slides](/assets/docs/rheology-aqv-2026.pdf)."
+    fr: "Cours en ligne *Rheology of cells and tissues* pour le GDR AQV : [vidéo](https://drive.google.com/file/d/1jpHqy4s4z4XawJF95G_b_JL_QcpAPzl8/view) et [diapositives](/assets/docs/rheology-aqv-2026.pdf)."
 
 - date: 2026-02-09
   text:
