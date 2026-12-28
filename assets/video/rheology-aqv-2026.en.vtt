@@ -681,15 +681,15 @@ with this creep function,
 
 00:16:44.200 --> 00:16:50.370 line:1% position:58% size:80% align:center
 well, the whole deformation that
-you get from the spring element
+you get from the fluid element
 
 00:16:50.670 --> 00:16:55.290 line:1% position:58% size:80% align:center
-will be ridiculously small
-compared to the deformation
+will be much bigger* than the deformation
+<i>*I said “ridiculously small”: a slip, sorry!</i>
 
 00:16:55.330 --> 00:16:59.150 line:1% position:58% size:80% align:center
 that you had right there
-from the fluid element.
+from the spring element.
 
 00:16:59.410 --> 00:17:05.270 line:1% position:58% size:80% align:center
 So this material, in the end,

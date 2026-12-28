@@ -12,7 +12,7 @@ description: >-
 <h1>Gallery</h1>
 
 <div class="prose">
-  <p class="lead">Making a measurement and making an image are the same gesture performed twice. These images came out of experiments and went on to be recognised in image competitions or appear on a journal cover.</p>
+  <p class="lead">Under the microscope, a measurement is sometimes a pleasure to look at too. These images came out of experiments, and went on to be recognised in competitions or chosen for a journal cover.</p>
 </div>
 
 <ul class="gallery-list">

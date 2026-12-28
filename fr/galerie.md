@@ -13,7 +13,7 @@ description: >-
 <h1>Galerie</h1>
 
 <div class="prose">
-  <p class="lead">Faire une mesure et faire une image sont le même geste accompli deux fois. Ces images sont issues d'expériences et ont ensuite été distinguées dans des concours d'images ou choisies pour faire la couverture d'un journal.</p>
+  <p class="lead">Au microscope, il arrive qu'une mesure soit aussi belle à regarder. Ces images viennent d'expériences, et ont ensuite été distinguées dans des concours ou choisies pour la couverture d'un journal.</p>
 </div>
 
 <ul class="gallery-list">
