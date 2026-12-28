@@ -24,7 +24,7 @@ description: >-
 
       <div class="bio">
         <p>I use soft matter physics to understand living systems. My work is experimental: I design measurements that put physical models of tissues to the test (models I build with theoreticians, and sometimes on my own) to find where they hold, where they break, and which mechanism is missing.</p>
-        <p>Trained as an engineer at ESPCI Paris and holding a PhD in biophysics, I spent three and a half years in industrial R&amp;D at Saint-Gobain, where I worked on controlling the flow and deposition of materials in 3D printing, which led to three patent families. I returned to fundamental research in 2024 at the Laboratoire Jean Perrin, where I build droplet sensors and magnetic rheometers to measure stresses and material properties inside developing embryos.</p>
+        <p>Trained as an engineer at ESPCI Paris and holding a PhD in physics, I spent three and a half years in industrial R&amp;D at Saint-Gobain, where I worked on controlling the flow and deposition of materials in 3D printing, which led to three patent families. I returned to fundamental research in 2024 at the Laboratoire Jean Perrin, where I build droplet sensors and magnetic rheometers to measure stresses and material properties inside developing embryos.</p>
       </div>
 
       <div class="links-wrapper">

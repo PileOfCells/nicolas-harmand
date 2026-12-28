@@ -13,7 +13,7 @@ description: >-
 <div class="prose">
   <p class="lead">My work sits at the interface between soft matter physics and biological systems. I trained as an engineer with a broad scientific background at ESPCI Paris, alongside a Master's degree in the ICFP programme, specialising in Soft Matter and Biological Physics. That is where the conviction took hold that physical concepts can genuinely explain how living tissues behave and organise themselves.</p>
 
-  <p>I then completed a PhD in biophysics at the Laboratoire Matière et Systèmes Complexes, Université Paris Cité, supervised by Sylvie Hénon, on the relevance and the limits of surface and line tensions in accounting for the shapes of epithelial cells. Earlier, during my Master's, a research placement in Manu Prakash's lab at Stanford introduced me to topological defects in active bacterial colonies (my first encounter with living matter treated as a liquid crystal).</p>
+  <p>I then completed a PhD in physics at the Laboratoire Matière et Systèmes Complexes, Université Paris Cité, supervised by Sylvie Hénon, on the relevance and the limits of surface and line tensions in accounting for the shapes of epithelial cells. Earlier, during my Master's, a research placement in Manu Prakash's lab at Stanford introduced me to topological defects in active bacterial colonies (my first encounter with living matter treated as a liquid crystal).</p>
 
   <p>After the PhD I chose to test my physics against applied industrial research, joining Saint-Gobain Recherche Paris as an R&amp;D engineer. Over three and a half years I worked on controlling the flow and deposition of materials in 3D printing, which led to three patent families (three French patents granted). That period taught me something an academic track rarely does: how to make an experiment robust enough that a full industrial process can depend on it. I returned to fundamental research in 2024 at the Laboratoire Jean Perrin, where I build droplet sensors and magnetic rheometers to measure stresses and material properties inside zebrafish embryos.</p>
 
@@ -49,7 +49,7 @@ description: >-
       <div class="time-details">
         <h3>PhD, then bridging postdoctoral contract</h3>
         <p class="location">Laboratoire Matière et Systèmes Complexes, Université Paris Cité — Paris</p>
-        <p class="description">PhD defended in 2019, supervised by Sylvie Hénon; bridging contract until June 2020.</p>
+        <p class="description">PhD defended in 2019, supervised by Sylvie Hénon; bridging contract until May 2020.</p>
       </div>
     </div>
     <div class="timeline-item">
@@ -77,7 +77,7 @@ description: >-
       <h2>Funding</h2>
       <ul class="bullet-list">
         <li><strong>2026: €20,000.</strong> Interlaboratory project grant, IBPS, for 2026–2027.</li>
-        <li><strong>2019.</strong> Bridging postdoctoral contract, Labex <em>Who Am I?</em>, following a competitive application process.</li>
+        <li><strong>2019.</strong> Six-month bridging postdoctoral contract, Labex <em>Who Am I?</em>, following a competitive application process.</li>
         <li><strong>2016.</strong> Three-year doctoral funding, awarded by competitive examination of the EDPIF doctoral school.</li>
       </ul>
     </div>

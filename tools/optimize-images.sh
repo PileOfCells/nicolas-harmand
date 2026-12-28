@@ -82,7 +82,7 @@ photo epithelia-shape.jpg        epithelia-shape        400 800 1200
 photo epithelia-section.png      epithelia-section      780
 photo epithelia-model.png        epithelia-model        410 820
 
-# Gouttes senseurs : fig. 1B et fig. 10E de l'EPJ E 2026 (CC BY 4.0).
+# Gouttes capteurs : fig. 1B et fig. 10E de l'EPJ E 2026 (CC BY 4.0).
 photo droplet-schematic.png      droplet-schematic      480 960
 photo droplet-embryo.png         droplet-embryo         400 800
 recadre droplet-embryo.png       droplet-embryo-card    665x455+250+770  400 800

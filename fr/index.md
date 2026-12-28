@@ -6,7 +6,7 @@ title: Physique du vivant
 description: >-
   Nicolas Harmand, chercheur post-doctorant au Laboratoire Jean Perrin
   (Sorbonne Université / CNRS). Physique de la matière molle appliquée au
-  vivant : mécanique des tissus, morphogenèse et senseurs de contrainte in situ.
+  vivant : mécanique des tissus, morphogenèse et capteurs de contrainte in situ.
 ---
 <!-- SYNC: index.md : toute modification ici doit être reportée sur la page anglaise. -->
 
@@ -25,7 +25,7 @@ description: >-
 
       <div class="bio">
         <p>J'utilise la physique de la matière molle pour comprendre le vivant. Ma démarche est expérimentale : je conçois des mesures qui mettent à l'épreuve les modèles physiques des tissus (que je construis avec des théoriciens, et parfois seul) pour déterminer où ils tiennent, où ils rompent, et quel mécanisme leur manque.</p>
-        <p>Ingénieur ESPCI Paris et docteur en biophysique, j'ai passé trois ans et demi en R&amp;D industrielle chez Saint-Gobain, où j'ai travaillé sur le contrôle de l'écoulement et du dépôt de matière en impression 3D, ce qui a donné lieu à trois familles de brevets. Je suis revenu à la recherche fondamentale en 2024 au Laboratoire Jean Perrin, où je construis des gouttes senseurs et des rhéomètres magnétiques pour mesurer contraintes et propriétés matérielles à l'intérieur d'embryons en développement.</p>
+        <p>Ingénieur ESPCI Paris et docteur en physique, j'ai passé trois ans et demi en R&amp;D industrielle chez Saint-Gobain, où j'ai travaillé sur le contrôle de l'écoulement et du dépôt de matière en impression 3D, ce qui a donné lieu à trois familles de brevets. Je suis revenu à la recherche fondamentale en 2024 au Laboratoire Jean Perrin, où je construis des gouttes capteurs et des rhéomètres magnétiques pour mesurer contraintes et propriétés matérielles à l'intérieur d'embryons en développement.</p>
       </div>
 
       <div class="links-wrapper">

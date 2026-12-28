@@ -15,9 +15,9 @@ description: >-
 <div class="prose">
   <p class="lead">Mon travail se situe à l'interface entre la physique de la matière molle et les systèmes biologiques. J'ai d'abord suivi une formation d'ingénieur pluridisciplinaire à l'ESPCI Paris, doublée d'un Master 2 ICFP, parcours <em lang="en">Soft Matter and Biological Physics</em>. C'est là que s'est forgée la conviction que des concepts physiques peuvent réellement rendre compte du fonctionnement et de l'auto-organisation des tissus vivants.</p>
 
-  <p>J'ai ensuite effectué un doctorat en biophysique au Laboratoire Matière et Systèmes Complexes, Université Paris Cité, sous la direction de Sylvie Hénon, sur la pertinence et les limites des tensions de surface et de ligne pour rendre compte des formes des cellules épithéliales. Auparavant, pendant mon master, un stage de recherche dans le laboratoire de Manu Prakash à Stanford m'avait initié aux défauts topologiques dans les colonies bactériennes actives (ma première rencontre avec la matière vivante traitée comme un cristal liquide).</p>
+  <p>J'ai ensuite effectué un doctorat en physique au Laboratoire Matière et Systèmes Complexes, Université Paris Cité, sous la direction de Sylvie Hénon, sur la pertinence et les limites des tensions de surface et de ligne pour rendre compte des formes des cellules épithéliales. Auparavant, pendant mon master, un stage de recherche dans le laboratoire de Manu Prakash à Stanford m'avait initié aux défauts topologiques dans les colonies bactériennes actives (ma première rencontre avec la matière vivante traitée comme un cristal liquide).</p>
 
-  <p>Après la thèse, j'ai choisi de confronter ma physique à la recherche industrielle appliquée en rejoignant Saint-Gobain Recherche Paris comme ingénieur de recherche. Pendant trois ans et demi, j'y ai travaillé sur le contrôle de l'écoulement et du dépôt de matière en impression 3D, ce qui a donné lieu à trois familles de brevets (dont trois brevets français délivrés). Cette période m'a appris quelque chose qu'un parcours purement académique enseigne rarement : rendre une expérience assez robuste pour qu'un procédé industriel d'envergure en dépende. Je suis revenu à la recherche fondamentale en 2024 au Laboratoire Jean Perrin, où je construis des gouttes senseurs et des rhéomètres magnétiques pour mesurer contraintes et propriétés matérielles à l'intérieur d'embryons de poisson-zèbre.</p>
+  <p>Après la thèse, j'ai choisi de confronter ma physique à la recherche industrielle appliquée en rejoignant Saint-Gobain Recherche Paris comme ingénieur de recherche. Pendant trois ans et demi, j'y ai travaillé sur le contrôle de l'écoulement et du dépôt de matière en impression 3D, ce qui a donné lieu à trois familles de brevets (dont trois brevets français délivrés). Cette période m'a appris quelque chose qu'un parcours purement académique enseigne rarement : rendre une expérience assez robuste pour qu'un procédé industriel d'envergure en dépende. Je suis revenu à la recherche fondamentale en 2024 au Laboratoire Jean Perrin, où je construis des gouttes capteurs et des rhéomètres magnétiques pour mesurer contraintes et propriétés matérielles à l'intérieur d'embryons de poisson-zèbre.</p>
 
   <p><a href="{{ '/assets/docs/cv.pdf' | relative_url }}">CV complet (PDF, 53 ko)</a></p>
 </div>
@@ -35,7 +35,7 @@ description: >-
       <div class="time-details">
         <h3>Chercheur post-doctorant</h3>
         <p class="location">Laboratoire Jean Perrin, Sorbonne Université — Paris</p>
-        <p class="description">Gouttes senseurs de contrainte et rhéologie par ferrofluide dans l'embryon de poisson-zèbre, avec Léa-Laetitia Pontani, dans le cadre du projet ANR MECAMATRIX.</p>
+        <p class="description">Gouttes capteurs de contrainte et rhéologie par ferrofluide dans l'embryon de poisson-zèbre, avec Léa-Laetitia Pontani, dans le cadre du projet ANR MECAMATRIX.</p>
       </div>
     </div>
     <div class="timeline-item">
@@ -51,7 +51,7 @@ description: >-
       <div class="time-details">
         <h3>Doctorat, puis contrat de transition post-doctorale</h3>
         <p class="location">Laboratoire Matière et Systèmes Complexes, Université Paris Cité — Paris</p>
-        <p class="description">Thèse soutenue en 2019, sous la direction de Sylvie Hénon ; contrat de transition jusqu'en juin 2020.</p>
+        <p class="description">Thèse soutenue en 2019, sous la direction de Sylvie Hénon ; contrat de transition jusqu'en mai 2020.</p>
       </div>
     </div>
     <div class="timeline-item">
@@ -79,7 +79,7 @@ description: >-
       <h2>Financements</h2>
       <ul class="bullet-list">
         <li><strong>2026 : 20 000 €.</strong> Financement de projet interlaboratoire, IBPS, pour 2026-2027.</li>
-        <li><strong>2019.</strong> Contrat de transition post-doctorale, Labex <em lang="en">Who Am I?</em>, sur appel à projets.</li>
+        <li><strong>2019.</strong> Contrat de transition post-doctorale de six mois, Labex <em lang="en">Who Am I?</em>, sur appel à projets.</li>
         <li><strong>2016.</strong> Financement doctoral de trois ans, obtenu au concours de l'école doctorale EDPIF.</li>
       </ul>
     </div>
