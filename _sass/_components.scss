@@ -330,6 +330,7 @@ a.highlight-tag {
 
 /* ── Tableau d'encadrement ───────────────────────────────────────────── */
 .table-scroll { overflow-x: auto; margin-top: 32px; }
+.table-note { margin-top: 28px; }
 
 .supervision-table {
   width: 100%;
@@ -342,6 +343,7 @@ a.highlight-tag {
        text-transform: uppercase; letter-spacing: 0.05em; }
   td { color: var(--text-secondary); }
   td.student-name { color: var(--text-primary); font-weight: 500; }
+  .nowrap { white-space: nowrap; }
 }
 
 /* ── Backgammon ──────────────────────────────────────────────────────── */
@@ -406,6 +408,7 @@ a.highlight-tag {
   }
 
   .supervision-table tr:last-child { border-bottom: 0; }
+  .supervision-table td:empty { display: none; }
 
   .supervision-table td {
     position: relative;

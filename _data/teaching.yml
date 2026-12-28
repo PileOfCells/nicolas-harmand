@@ -1,0 +1,25 @@
+# Heures d'enseignement : une entrée par cours et par année universitaire, la plus
+# récente en haut. Le total affiché en tête de la page est calculé d'ici.
+#   lectures : cours magistraux (CM) ; tutorials : TD ; labs : TP
+- years: "2026-27"
+  course:
+    en: Mechanics and mechanobiology
+    fr: Mécanique et mécanobiologie
+  place: "Master IBP, Sorbonne Université"
+  lectures: 8
+  tutorials: 2
+
+- years: "2025-26"
+  course:
+    en: Mechanics and mechanobiology
+    fr: Mécanique et mécanobiologie
+  place: "Master IBP, Sorbonne Université"
+  lectures: 11
+  tutorials: 1
+
+- years: "2016-19"
+  course:
+    en: Matlab programming
+    fr: Programmation Matlab
+  place: "ESPCI Paris"
+  labs: 91

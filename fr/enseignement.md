@@ -12,22 +12,12 @@ description: >-
 
 <h1>Enseignement &amp; encadrement</h1>
 
-<div class="prose">
-  <p class="lead">Expliquer une mesure à quelqu'un qui n'a pas votre formation, c'est le même travail que la faire : on découvre ce qu'on comprend vraiment. J'enseigne la physique à des biologistes, et je construis le matériel quand il n'existe pas.</p>
-</div>
-
 <section class="section">
   <h2 class="section-title">Enseignement</h2>
-  <ul class="conf-list">
-    <li>
-      <span class="conf-year">2025-26</span>
-      <span><strong>Mécanique et mécanobiologie</strong>, 12 h de cours magistral, Master IBP <em lang="en">Interface Biology-Physics</em>, Sorbonne Université. Cours construit personnellement : 6 h au tableau sur la capillarité et les fluides viscoélastiques, 6 h sur la mesure mécanique en biologie, plus un TD et deux sujets d'examen. Les étudiants viennent de la biologie : certains concepts physiques doivent être rendus intuitifs sans être aplatis, tout en allant assez loin dans la complexité sous-jacente pour rester utiles à la compréhension du vivant.</span>
-    </li>
-    <li>
-      <span class="conf-year">2016-19</span>
-      <span><strong>Programmation Matlab</strong>, 91 h de travaux pratiques, ESPCI Paris, pendant mon doctorat.</span>
-    </li>
-  </ul>
+  {% include teaching-hours.html %}
+  <div class="prose table-note">
+    <p>J'ai construit le cours de mécanobiologie pour des étudiants venant de la biologie : capillarité et fluides viscoélastiques au tableau, puis mesure mécanique en biologie, avec les TD et les sujets d'examen.</p>
+  </div>
 </section>
 
 <section class="section">

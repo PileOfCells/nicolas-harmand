@@ -11,22 +11,12 @@ description: >-
 
 <h1>Teaching &amp; supervision</h1>
 
-<div class="prose">
-  <p class="lead">Explaining a measurement to someone who does not share your training is the same work as making it: you find out what you actually understand. I teach physics to biologists, and I build the material from scratch when none exists.</p>
-</div>
-
 <section class="section">
   <h2 class="section-title">Teaching</h2>
-  <ul class="conf-list">
-    <li>
-      <span class="conf-year">2025–26</span>
-      <span><strong>Mechanics and mechanobiology</strong>, 12 h of lectures, Master IBP <em>Interface Biology-Physics</em>, Sorbonne Université. Course built personally: 6 h at the blackboard on capillarity and viscoelastic fluids, 6 h on mechanical measurement in biology, plus a problem class and two exam papers. The students come from biology, so some physical concepts have to be made intuitive without being flattened, while the course still goes far enough into the underlying complexity to remain useful for understanding living systems.</span>
-    </li>
-    <li>
-      <span class="conf-year">2016–19</span>
-      <span><strong>Matlab programming</strong>, 91 h of lab classes, ESPCI Paris, during my PhD.</span>
-    </li>
-  </ul>
+  {% include teaching-hours.html %}
+  <div class="prose table-note">
+    <p>I built the mechanobiology course for students coming from biology: capillarity and viscoelastic fluids at the blackboard, then mechanical measurement in biology, with tutorials and exam papers.</p>
+  </div>
 </section>
 
 <section class="section">

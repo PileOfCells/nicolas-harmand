@@ -1,0 +1,29 @@
+{%- comment -%}
+  Total des heures enseignées, puis détail par année, depuis _data/teaching.yml.
+{%- endcomment -%}
+{%- assign cm = 0 -%}{%- assign td = 0 -%}{%- assign tp = 0 -%}
+{%- for c in site.data.teaching -%}
+  {%- assign cm = cm | plus: c.lectures -%}
+  {%- assign td = td | plus: c.tutorials -%}
+  {%- assign tp = tp | plus: c.labs -%}
+{%- endfor -%}
+{%- assign total = cm | plus: td | plus: tp -%}
+{%- if page.lang == "fr" -%}
+  {%- assign h = "Années,Cours,Établissement,CM,TD,TP" | split: "," -%}
+<p class="question">{{ total }}&nbsp;heures d'enseignement : {{ cm }}&nbsp;h de cours magistral, {{ td }}&nbsp;h de TD et {{ tp }}&nbsp;h de TP.</p>
+{%- else -%}
+  {%- assign h = "Years,Course,Institution,Lectures,Tutorials,Labs" | split: "," -%}
+<p class="question">{{ total }}&nbsp;hours taught: {{ cm }}&nbsp;h of lectures, {{ td }}&nbsp;h of tutorials and {{ tp }}&nbsp;h of lab classes.</p>
+{%- endif %}
+<div class="table-scroll">
+  <table class="supervision-table">
+    <thead>
+      <tr>{% for x in h %}<th>{{ x }}</th>{% endfor %}</tr>
+    </thead>
+    <tbody>
+      {%- for c in site.data.teaching %}
+      <tr><td data-label="{{ h[0] }}" class="nowrap">{% if page.lang == "en" %}{{ c.years | replace: "-", "–" }}{% else %}{{ c.years }}{% endif %}</td><td data-label="{{ h[1] }}" class="student-name">{{ c.course[page.lang] }}</td><td data-label="{{ h[2] }}">{{ c.place }}</td><td data-label="{{ h[3] }}" class="nowrap">{% if c.lectures %}{{ c.lectures }}&nbsp;h{% endif %}</td><td data-label="{{ h[4] }}" class="nowrap">{% if c.tutorials %}{{ c.tutorials }}&nbsp;h{% endif %}</td><td data-label="{{ h[5] }}" class="nowrap">{% if c.labs %}{{ c.labs }}&nbsp;h{% endif %}</td></tr>
+      {%- endfor %}
+    </tbody>
+  </table>
+</div>

@@ -74,7 +74,8 @@ rappelle son homologue anglaise.
 
 Coordonnées, ORCID, Scholar et affiliation : `_data/identity.yml` (un seul
 endroit, répercuté partout, y compris dans les données structurées).
-Libellés du menu : `_data/nav.yml`.
+Libellés du menu : `_data/nav.yml`. Heures d'enseignement : `_data/teaching.yml`
+(le total affiché est calculé).
 
 ## Ajouter une image
 
