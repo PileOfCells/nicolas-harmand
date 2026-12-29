@@ -17,7 +17,7 @@ description: >-
 
   <p>J'ai ensuite effectué un doctorat en physique au Laboratoire Matière et Systèmes Complexes, Université Paris Cité, sous la direction de Sylvie Hénon, sur la pertinence et les limites des tensions de surface et de ligne pour rendre compte des formes des cellules épithéliales. Auparavant, pendant mon master, un stage de recherche dans le laboratoire de Manu Prakash à Stanford m'avait initié aux défauts topologiques dans les colonies bactériennes actives (ma première rencontre avec la matière vivante traitée comme un cristal liquide).</p>
 
-  <p>Après la thèse, j'ai choisi de confronter ma physique à la recherche industrielle appliquée en rejoignant Saint-Gobain Recherche Paris comme ingénieur de recherche. Pendant trois ans et demi, j'y ai travaillé sur le contrôle de l'écoulement et du dépôt de matière en impression 3D, ce qui a donné lieu à trois familles de brevets (dont trois brevets français délivrés). Cette période m'a appris quelque chose qu'un parcours purement académique enseigne rarement : rendre une expérience assez robuste pour qu'un procédé industriel d'envergure en dépende. Je suis revenu à la recherche fondamentale en 2024 au Laboratoire Jean Perrin, où je construis des gouttes capteurs et des rhéomètres magnétiques pour mesurer contraintes et propriétés matérielles à l'intérieur d'embryons de poisson-zèbre.</p>
+  <p>Après la thèse, j'ai choisi de confronter ma physique à la recherche industrielle appliquée en rejoignant Saint-Gobain Recherche Paris comme ingénieur R&amp;D. Pendant trois ans et demi, j'y ai travaillé sur le contrôle de l'écoulement et du dépôt de matière en impression 3D, ce qui a donné lieu à trois familles de brevets (dont trois brevets français délivrés). Cette période m'a appris quelque chose qu'un parcours purement académique enseigne rarement : rendre une expérience assez robuste pour qu'un procédé industriel d'envergure en dépende. Je suis revenu à la recherche fondamentale en 2024 au Laboratoire Jean Perrin, où je construis des gouttes capteurs et des rhéomètres magnétiques pour mesurer contraintes et propriétés matérielles à l'intérieur d'embryons de poisson-zèbre.</p>
 
   <p><a href="{{ '/assets/docs/cv.pdf' | relative_url }}">CV complet (PDF, 53 ko)</a></p>
 </div>
@@ -41,7 +41,7 @@ description: >-
     <div class="timeline-item">
       <span class="time-period">2020-2024</span>
       <div class="time-details">
-        <h3>Ingénieur de recherche R&amp;D</h3>
+        <h3>Ingénieur R&amp;D</h3>
         <p class="location">Saint-Gobain Recherche Paris — Aubervilliers</p>
         <p class="description">Écoulement et dépôt de matière en impression 3D. Trois familles de brevets, dont trois brevets français délivrés.</p>
       </div>
@@ -98,7 +98,7 @@ description: >-
 <section class="section">
   <h2 class="section-title">Service à la communauté</h2>
   <ul class="bullet-list">
-    <li><strong>Relecture.</strong> Relecteur (<em lang="en">reviewer</em>) pour <em>iScience</em> (Cell Press).</li>
+    <li><strong>Évaluation par les pairs.</strong> Reviewer pour <em>iScience</em> (Cell Press).</li>
     <li><strong>Organisation.</strong> Co-organisateur du symposium <em lang="en">Dynamics of Extra-Cellular Matrix: Insights Into Force Transmission and Microenvironment Regulation</em> (2024), une journée de présentations avec des intervenants internationaux.</li>
   </ul>
 </section>

@@ -1,6 +1,6 @@
 # Source unique : accueil, page Publications, pages thématiques, JSON-LD.
 # Pour ajouter un article, copier un bloc et l'insérer en tête de `articles`.
-# À la parution d'une prépublication, déplacer son bloc de `preprints` vers
+# À la parution d'un preprint, déplacer son bloc de `preprints` vers
 # `articles`, retirer `preprint: true` et mettre à jour revue, référence et DOI.
 # Métadonnées vérifiées via Crossref, bioRxiv, arXiv et Google Patents
 # (octobre et décembre 2026).

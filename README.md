@@ -34,7 +34,7 @@ données structurées et dans le sitemap.
       fr: "Couverture du journal"
 ```
 
-Une prépublication va sous `preprints:`, avec les mêmes champs et
+Un preprint va sous `preprints:`, avec les mêmes champs et
 `preprint: true`. À la parution, déplacer le bloc sous `articles:`, retirer
 cette ligne et mettre à jour revue, référence et DOI.
 

@@ -1,17 +1,17 @@
 # Les quatre entrées les plus récentes s'affichent sur la page d'accueil.
 # Fichier vide : la section disparaît.
 # Lien vers un fichier du site : chemin commençant par /, par exemple
-# [diapositives](/assets/docs/fichier.pdf).
+# [slides](/assets/docs/fichier.pdf).
 - date: 2026-11-30
   text:
     en: "Preprint on bioRxiv: an open-source design for ferrofluid droplet rheology, applied to the zebrafish embryo."
-    fr: "Prépublication sur bioRxiv : un dispositif en matériel libre pour la rhéologie par gouttes de ferrofluide, appliqué à l'embryon de poisson-zèbre."
+    fr: "Preprint sur bioRxiv : un dispositif open-source pour la rhéologie par gouttes de ferrofluide, appliqué à l'embryon de poisson-zèbre."
   url: https://doi.org/10.64898/2026.11.24.768889
 
 - date: 2026-11-06
   text:
     en: "Online lecture *Rheology of cells and tissues* for the AQV research network: [video](/teaching/#rheology-lecture) and [slides](/assets/docs/rheology-aqv-2026.pdf)."
-    fr: "Cours en ligne *Rheology of cells and tissues* pour le GDR AQV : [vidéo](/fr/enseignement/#cours-rheologie) et [diapositives](/assets/docs/rheology-aqv-2026.pdf)."
+    fr: "Cours en ligne *Rheology of cells and tissues* pour le GDR AQV : [vidéo](/fr/enseignement/#cours-rheologie) et [slides](/assets/docs/rheology-aqv-2026.pdf)."
 
 - date: 2026-02-09
   text:

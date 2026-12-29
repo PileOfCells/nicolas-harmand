@@ -4,7 +4,7 @@ lang: fr
 permalink: /fr/publications/
 title: Publications
 description: >-
-  Prépublications, articles à comité de lecture, thèse de doctorat et brevets de
+  Preprints, articles à comité de lecture, thèse de doctorat et brevets de
   Nicolas Harmand.
 ---
 <!-- SYNC: publications.md -->

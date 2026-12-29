@@ -39,7 +39,7 @@ description: >-
     <div class="timeline-item">
       <span class="time-period">2020-2024</span>
       <div class="time-details">
-        <h3>R&amp;D research engineer</h3>
+        <h3>R&amp;D engineer</h3>
         <p class="location">Saint-Gobain Recherche Paris — Aubervilliers</p>
         <p class="description">Flow and deposition of materials in 3D printing. Three patent families, including three granted French patents.</p>
       </div>

@@ -87,7 +87,7 @@ photo droplet-schematic.png      droplet-schematic      480 960
 photo droplet-embryo.png         droplet-embryo         400 800
 recadre droplet-embryo.png       droplet-embryo-card    665x455+250+770  400 800
 
-# Module de champ : fig. 1A de la prépublication bioRxiv 2026 (CC BY 4.0).
+# Module de champ : fig. 1A du preprint bioRxiv 2026 (CC BY 4.0).
 photo field-module.png           field-module           560 1120
 
 # Carte d'inférence de forces : thèse (2019), fig. 5.3, panneau de droite,

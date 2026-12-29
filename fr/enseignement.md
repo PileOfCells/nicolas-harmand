@@ -25,8 +25,8 @@ description: >-
   <ul class="conf-list">
     <li id="cours-rheologie">
       <span class="conf-year">2026</span>
-      <span><strong>Rhéologie des cellules et des tissus</strong>, cours en ligne dans la série <em lang="en">AQV interdisciplinary online courses</em> du <a href="https://gdr-aqv.ijm.fr/" rel="noopener noreferrer" target="_blank">GDR AQV</a> (GDR 2108). <span class="course-links"><a href="{{ '/assets/docs/rheology-aqv-2026.pdf' | relative_url }}">Diapositives (PDF)</a> <span class="note">Sous-titres en français et en anglais</span></span>
-        {%- include video.html name="rheology-aqv-2026" w=1280 h=618 sound=true subs="fr,en" label="Enregistrement du cours en ligne Rheology of cells and tissues, 26 minutes : diapositives dessinées à la main, avec le conférencier et des participants à la caméra" -%}
+      <span><strong>Rhéologie des cellules et des tissus</strong>, cours en ligne dans la série <em lang="en">AQV interdisciplinary online courses</em> du <a href="https://gdr-aqv.ijm.fr/" rel="noopener noreferrer" target="_blank">GDR AQV</a> (GDR 2108). <span class="course-links"><a href="{{ '/assets/docs/rheology-aqv-2026.pdf' | relative_url }}">Slides (PDF)</a> <span class="note">Sous-titres en français et en anglais</span></span>
+        {%- include video.html name="rheology-aqv-2026" w=1280 h=618 sound=true subs="fr,en" label="Enregistrement du cours en ligne Rheology of cells and tissues, 26 minutes : slides dessinées à la main, avec le conférencier et des participants à la caméra" -%}
       </span>
     </li>
     <li>
